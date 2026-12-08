@@ -4,6 +4,12 @@ The curriculum should not rely on self-assessment alone.
 
 Learners need feedback from automated checks, reference solutions, worked examples, and human review rubrics. Without those, the course can create confidence without skill.
 
+Use the [lab template](../templates/lab.md) for guided practice and the
+[assessment template](../templates/assessment.md) for independent evidence.
+The [core practical](../capstones/core-practical/README.md) governs the
+proposed timed pilot. Public reference artifacts support formative feedback
+only. Require unfamiliar tasks and independent replay for competency claims.
+
 ## Feedback Layers
 
 ## 1. Automated Checks

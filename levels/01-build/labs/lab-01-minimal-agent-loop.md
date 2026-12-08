@@ -6,7 +6,7 @@ Build the smallest useful agent loop: a model call that can either answer direct
 
 ## Run this in the browser
 
-Open the [Lab 1 browser workspace](#/levels/01-build/labs/lab-01/workspace) to edit and run your starter code without a local Python setup. The local command below remains available for comparison.
+In the course viewer, open the [Lab 1 browser workspace](#/levels/01-build/labs/lab-01/workspace) to edit and run your starter code without a local Python setup. This is a viewer route. On GitHub or in a checkout, use the local command below.
 
 ## Build
 

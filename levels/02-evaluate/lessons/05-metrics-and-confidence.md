@@ -216,6 +216,6 @@ your benchmark are large enough to act on.
 - [`evals/strongbench_benchmark/thresholds.json`](../../../evals/strongbench_benchmark/thresholds.json)
   — a gate is a decision boundary, not an estimate. Notice that it is a single
   committed number, which is what makes crossing it unambiguous.
-- [RLCR: Beyond Binary Rewards](https://openreview.net/pdf?id=ASQ649zdHm)
+- [RLCR: Beyond Binary Rewards](https://arxiv.org/abs/2507.16806)
   — an example of using a proper scoring rule to reward calibrated confidence;
   distinguish its training result from post-hoc threshold selection.

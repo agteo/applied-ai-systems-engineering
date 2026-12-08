@@ -232,8 +232,8 @@ Check your answer:
   behaviour rather than as a number.
 
 - [TRL GRPO trainer source docs](https://github.com/huggingface/trl/blob/main/docs/source/grpo_trainer.md) — read "Looking deeper into the GRPO method", especially completion groups, advantage computation, KL estimation, and loss types. Use it to decide what reward normalization and KL settings your experiment would declare.
-- [TRL PPO trainer source docs](https://github.com/huggingface/trl/blob/main/docs/source/ppo_trainer.md) — read the logged metrics section. Use it to decide which metrics would appear in your experiment report before you trust a reward curve.
-- [TRL experimental PPO trainer implementation](https://github.com/huggingface/trl/blob/main/trl/experimental/ppo/ppo_trainer.py) — inspect where the policy, reference model, reward model, and value model enter the trainer. Use it to explain why PPO has more moving pieces than the local analysis path in this repo.
+- [TRL v0.26.0 PPO trainer docs](https://huggingface.co/docs/trl/v0.26.0/ppo_trainer) — read the logged metrics section. Use it to decide which metrics would appear in your experiment report before you trust a reward curve.
+- [TRL v0.26.0 experimental PPO trainer implementation](https://github.com/huggingface/trl/blob/v0.26.0/trl/experimental/ppo/ppo_trainer.py) — inspect where the policy, reference model, reward model, and value model enter the trainer. Use it to explain why PPO has more moving pieces than the local analysis path in this repo.
 
 ## Checkpoint
 

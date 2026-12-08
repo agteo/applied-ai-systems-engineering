@@ -1,12 +1,12 @@
 <div align="center">
 
-# Applied AI Systems Engineering
+# Applied Agent Engineering
 
-**Build AI systems whose behavior can be measured, diagnosed, improved, and owned.**
+**Build an agent, measure its behavior, diagnose failures and prove a change helped.**
 
-An open curriculum and executable lab environment that takes one real agent from
-a tool-using assistant to a measurable, diagnosable, data-producing, locally
-improvable system.
+An open curriculum for software and QA engineers, data and infrastructure
+teams, product managers and domain experts. Follow one expense workflow from
+tool calls to an evidence-backed deployment decision.
 
 [![Level 1 checks](https://github.com/agteo/applied-ai-systems-engineering/actions/workflows/level-1.yml/badge.svg)](https://github.com/agteo/applied-ai-systems-engineering/actions/workflows/level-1.yml)
 [![Level 2 benchmark](https://github.com/agteo/applied-ai-systems-engineering/actions/workflows/level-2.yml/badge.svg)](https://github.com/agteo/applied-ai-systems-engineering/actions/workflows/level-2.yml)
@@ -62,7 +62,8 @@ Every agent and builder in this repo runs on the Python standard library alone.
 `pytest` is needed only for the tests:
 
 ```bash
-python3 -m pip install -r examples/strongbench-expense-agent/requirements.txt
+# From the repository root in a virtual environment
+python3 -m pip install 'pytest>=8,<10'
 python3 -m pytest
 ```
 
@@ -72,39 +73,37 @@ python3 -m pytest
 
 ## 🎯 What This Is
 
-**Applied AI Systems Engineering** is the discipline of building AI systems whose
-behavior can be measured, diagnosed, improved, and owned.
+Applied Agent Engineering is the discipline of systematically building,
+evaluating, diagnosing and improving agents and the systems they operate in.
+A working demo can quote the right amount while silently changing another
+employee’s record. An engineer needs evidence about both.
 
-This repository is an open-source curriculum and lab environment for developing
-that talent. The goal is not just to teach people how to build agents. The goal
-is to train engineers who can help organizations evaluate AI behavior rigorously,
-use proprietary data responsibly, decide when local or open model improvement is
-justified, and own more of their AI stack.
+1. **Learn** with the [syllabus](curriculum/syllabus.md) and
+   [selected readings](curriculum/references.md). Begin with Python, JSON,
+   Git and basic tests. Domain specialists can start by defining valid L2 cases
+   with an engineering partner.
+2. **Practise** with the [expense replay lab](levels/02-evaluate/labs/lab-06-paired-process-evaluation.md).
+   From the repository root run `python3 -m evals.replay`, then
+   `python3 -m evals.replay --faulty`. Both get every amount right.
+   The second exits 1. Find the two different reasons before reading the tests.
+3. **Demonstrate** independent work on unfamiliar cases. The
+   [three-hour practical](capstones/core-practical/README.md) is a pilot
+   design. Lab completion carries no credential.
 
-Agents are the course's practical vehicle because they expose the full applied AI
-loop: tool use, workflow integration, evals, failure diagnosis, data generation,
-model adaptation, simulated environments, and reinforcement learning.
+The repository keeps its existing Applied AI Systems Engineering URL and
+broader [systems framework](curriculum/framework.md). Levels 1–4 are the
+common professional foundation. Choose a specialization by project need.
+The numbers describe prerequisites, not seniority.
 
-The course does not assume one generative model should perform every job.
-Learners combine deterministic code, specialised classifiers and decision
-models, generative models, and human review, then evaluate both the policy and
-the verifier stack. See the
-[intelligence and verification architecture](curriculum/intelligence-and-verification.md).
-
-```text
-Build → Evaluate → Diagnose → Data → Post-train → Environments → RL
+```mermaid
+flowchart LR
+  A["1 Harness"] --> B["2 Measurement"] --> C["3 Diagnosis"] --> D["4 Improvement"]
+  D --> Q["Applied engineering and assurance"]
+  D --> E["5 Post-training"]
+  D --> F["6 Environments and verifiers"]
+  E --> G["7 RL and agent learning"]
+  F --> G
 ```
-
-<details>
-<summary><i>Formerly "Applied Agent Engineering" — why the rename?</i></summary>
-
-<br>
-
-The course was renamed because its scope now covers evals, data, model
-improvement, environments, verifiers, and AI stack ownership — not only agent
-construction.
-
-</details>
 
 ### Learners are trained to become engineers who can
 
@@ -132,7 +131,7 @@ tracks.
 
 | Level | Module | Outcome |
 | :---: | --- | --- |
-| **0** | Foundations | Learn the engineering, LLM, data, and measurement basics needed for the course. |
+| Prep | Foundations | Learn the engineering, LLM, data, and measurement basics needed for the course. |
 | **1** | [Build](levels/01-build/README.md) | Build a tool-using agent that completes a multi-step business task. |
 | **2** | [Evaluate](levels/02-evaluate/README.md) | Create reproducible evals, graders, and benchmark reports. |
 | **3** | [Diagnose & Eval Ops](levels/03-diagnose/README.md) | Turn traces into failure datasets, regression checks, release gates, and evidence-backed failure analysis. |
@@ -147,17 +146,16 @@ tracks.
 
 | Status | Scope |
 | --- | --- |
-| ✅ **Executable** | Levels 1–6 — runnable locally, covered by CI |
+| ✅ **Executable** | L1–4 reference pipelines, L5 decision and data preparation, L6 simulation and the replay lab |
 | 📖 **Analysis only** | Level 7 — runs locally, but **does not train anything**, and does not prepare you for an RL engineering role |
-| 🖥️ **Optional GPU** | Track 5B and hosted RL training |
+| 🖥️ **Optional GPU** | External runtime required for actual training. No completed run or hosted validation here. |
 
-**Next build priority:** finance simulator scope expansion — keep the first slice
-expense-first, then add reporting, reconciliation, and related finance operations
-workflows.
+**Next build priority** is the independent assessment package. See the
+[prioritized backlog](docs/december-2026-roadmap.md) for planned labs and research.
 
 ### Capstones
 
-- **[Core Practical Capstone](capstones/core-practical/README.md)** — required, no GPU.
+- **[Core Practical Capstone](capstones/core-practical/README.md)** — specification only, no GPU.
 - **[Advanced GPU Model Adaptation Capstone](capstones/advanced-gpu-model-adaptation/README.md)** — optional, GPU required.
 
 ---
@@ -253,8 +251,7 @@ The current executable course project is the **StrongBench Expense Agent**.
 
 At first, it answers expense-policy questions and uses simple tools. Later,
 learners evaluate it, diagnose its failures, convert traces into training data,
-fine-tune or adapt a smaller local model, place it inside a simulated company
-environment, and eventually train it through experience.
+test simulated policies and decide whether adaptation is worth funding.
 
 The agent is not the final point. It is the scaffold for learning how proprietary
 data, evals, local models, verifiers, environments, and workflow ownership fit

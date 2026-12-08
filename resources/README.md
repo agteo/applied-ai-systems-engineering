@@ -6,6 +6,7 @@ no account and no spend.
 
 | Guide | Read it when |
 | --- | --- |
+| [Learning pathway](../curriculum/references.md) | Match a reading to a lab and check its limitations. |
 | [GPU Resources](gpu.md) | Before Track 5B. It costs money; know the number before you start. |
 
 ## What is deliberately not here
