@@ -94,7 +94,7 @@ paired changes, sample sizes and uncertainty. Protect held-out data from tuning,
 check judge bias, and report critical slices separately. A fixed benchmark may not
 represent deployment traffic, and small slices cannot establish low failure rates.
 
-Public benchmarks such as BFCL, τ-bench, GAIA, SWE-bench and IFEval measure
+[Public benchmarks](../../curriculum/references.md#benchmark-literacy) such as BFCL, τ-bench, GAIA, SWE-bench and IFEval measure
 different task families. Record the version, harness and scoring protocol before
 interpreting a score; use custom workflow evaluations for local requirements.
 See [Lab 6](labs/lab-06-paired-process-evaluation.md).
