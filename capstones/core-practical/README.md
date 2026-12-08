@@ -44,8 +44,12 @@ requirements for P1, **not commands in this checkout**.
 
 Submit a patch separating agent and grader edits, tests, a manifest with
 one clean replay command and hashes, JSONL results and representative
-redacted traces, a paired report and a one-page decision memo. Include one
-original probe and explain why an alternative fix lost. Identify unknowns
+redacted traces, a paired report and a one-page decision memo.
+
+## Differentiation Requirement
+
+Design one original probe beyond the supplied fixtures. Explain what failure
+it distinguishes and why an alternative intervention lost. Identify unknowns
 and distinguish simulated costs from billed costs. After grading, adapt
 only public examples for the [portfolio](../../templates/portfolio-writeup.md).
 

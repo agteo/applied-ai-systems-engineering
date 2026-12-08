@@ -4,7 +4,7 @@
 
 Applied AI Systems Engineering is the discipline of building intelligence systems whose behavior can be measured, diagnosed, improved, and owned.
 
-The curriculum is designed around one belief: building an agent is only the beginning. Serious engineering starts when you can explain whether the system works, why it fails, what data would improve it, and whether the organization should rely on a frontier API, retrieval system, workflow automation, local model, fine-tuned adapter, or reinforcement learning loop.
+**Applied Agent Engineering** applies that discipline to agents, their harnesses and execution environments. The curriculum is designed around one belief: building an agent is only the beginning. Serious engineering starts when you can explain whether the system works, why it fails, what data would improve it, and whether the organization should rely on a frontier API, retrieval system, workflow automation, local model, fine-tuned adapter, or reinforcement learning loop.
 
 Agents are used as the practical course vehicle because they expose the whole applied AI stack: deterministic software, specialised decision models, generative models, orchestration, tools, business data, evals, traces, feedback, post-training, environments, and deployment tradeoffs.
 

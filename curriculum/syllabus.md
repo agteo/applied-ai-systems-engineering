@@ -2,7 +2,7 @@
 
 ## Course Overview
 
-Applied AI Systems Engineering teaches engineers how to build AI systems that can use tools, complete realistic tasks, improve through systematic measurement, and make productive use of proprietary data.
+Applied Agent Engineering teaches engineers how to build AI systems that can use tools, complete realistic tasks, improve through systematic measurement, and make productive use of proprietary data.
 
 The course uses agents as the hands-on vehicle, but the broader goal is applied AI stack ownership: deterministic software, specialised decision systems, generative models, evals, verifiers, traces, data pipelines, workflow integration, simulation, and reinforcement learning.
 
@@ -56,7 +56,7 @@ Required for the optional local inference operations track:
 - HTTP APIs and reverse proxy concepts
 - access to a local or cloud inference environment, or a CPU-only edge setup for smaller models
 
-## Level 0: Foundations
+## Preparation (formerly Level 0): Foundations
 
 ### Purpose
 
@@ -81,6 +81,16 @@ Give learners the minimum foundation needed to build and evaluate applied AI sys
 Learners can call a model, validate structured output, run a small Python project, and explain why probabilistic systems need evaluation.
 
 ## Level 1: Build
+
+**Entry** — preparation above. **Portability check** — distinguish a model's
+proposal from the agent's goal, the harness's execution loop and the
+environment's authoritative state. Map one schema to a local function and
+an MCP tool. Validate arguments and identity at execution, even after model
+escalation. Inject an instruction into a receipt and verify that it cannot
+expand data access or authorize a write. Resume a long run after compaction
+from a checkpoint, keeping short-term context separate from durable memory.
+Revalidate approval and prove no duplicate effects. Change one adapter, then
+one harness setting separately. Compare success, failure classes, spend and p95.
 
 ### Purpose
 
@@ -115,6 +125,28 @@ The learner can build an agent that completes a multi-step expense task using at
 
 ## Level 2: Evaluate
 
+**Entry** — a traceable L1 workflow and basic proportions.
+
+### Evaluator integrity
+
+Sample actual user intents with domain review. Record exclusions, slice weights
+and dataset versions. Split by customer or template family before tuning,
+screen near duplicates and keep final tests private. Public benchmarks may
+already occur in training data. Freeze scorer, model settings and environment.
+Pair by task, repeat stochastic runs and bootstrap whole task families for a
+95% interval when there are enough independent families. Report variance
+across seeds separately. Three deterministic fixtures support no population claim.
+
+Run the [integrity lab](../levels/02-evaluate/labs/lab-06-paired-process-evaluation.md)
+before adopting an evaluation platform. Check known answers and inject bad
+arguments, missing events and state corruption. Count false accepts among
+known failures and false rejects among valid cases. Blind two reviewers,
+adjudicate disagreements and compare judge behavior under order reversal,
+paraphrase and repeated scoring. Treat a reward increase on an exploit as
+grader failure. Rescore both versions after any rubric change. Run cheap
+invariants on each PR, budget a nightly sample and reserve independent full
+review for release. Track cost per run and grader drift on fixed anchors.
+
 ### Purpose
 
 Teach learners how to know whether an agent is good.
@@ -148,6 +180,16 @@ Create a benchmark for StrongBench Expense Agent v1 with at least 100 tasks, mul
 The learner can design a paired comparison of two agent versions, report uncertainty and slice-level limitations, evaluate outcomes, actions and state where available, choose an automation threshold on development data, and explain why they trust both the policy and its verifiers.
 
 ## Level 3: Production Eval Operations and Diagnose
+
+**Entry** — versioned L2 results. **Incident drill** — cluster by earliest
+observed divergence. Separate model capability, harness, context/retrieval,
+memory, tool/integration, environment, specification and evaluator faults.
+Allow unknown or multiple causes. Record observation → hypothesis →
+intervention → experiment → result with event IDs and a counterexample.
+For a timeout after a write, inspect committed state before retrying with
+an idempotency key. Replay a long sequence across restarts. Redact the
+incident, preserve an audit trail, add a regression and name the alert owner.
+Compare live slice mix and grader agreement with the release baseline.
 
 ### Purpose
 
@@ -187,6 +229,23 @@ The learner can connect observation, evidence, hypothesis, intervention, experim
 
 ## Level 4: Agent Improvement Systems
 
+**Entry** — reproducible L3 failure. **Decision drill** — if a tool returns a
+stale policy to every model, first test retrieval freshness against a model
+swap. Set a trial and cost ceiling. Compare prompt, context, memory expiry,
+tool schema, harness retry, skill, routing, replacement, data and training
+options against the observed cause. Execute, verify, then propose one change.
+For hill-climbing, version skill instructions, test across tasks, models and
+phrasings on development data, and retire regressions. Keep automatic
+proposals isolated from permissions, graders and release. Log hashes, quality,
+cost and latency. Require independent held-out review and a rollback version.
+
+If success rises but a shadow run reads another employee's record, decide
+go/no-go and justify it. Block release, contain access, replay the incident
+and require independent clearance before resuming. Shadow runs suppress writes.
+For a data intervention, trace provenance from cleaned JSONL to a typed
+Parquet schema, explain how Hugging Face Datasets would load the splits and
+audit synthetic preference pairs against source trajectories.
+
 ### Purpose
 
 Select and test interventions using failure evidence, cost, latency, safety, and operational constraints; turn failures, traces, and human corrections into high-quality datasets when data is needed.
@@ -222,6 +281,12 @@ The learner can select and test a system intervention, explain tradeoffs and dep
 
 ## Level 5A: Model Improvement Decisions
 
+**Entry** — L2 and L4 evidence. Compare ordinary prompting, improved retrieval
+and adaptation on the same domain split. Specify desired behavior and a
+minimum gain before training. Compare managed customization with self-hosting
+on data retention, exportability, rollback and total cost. Report generalization,
+inference spend and operational burden. A justified no-training decision passes.
+
 ### Purpose
 
 Teach learners when any learned component is justified and when deterministic code, prompting, retrieval, tooling, workflow design, a specialised decision model, or a frontier API is the better intervention.
@@ -249,6 +314,13 @@ Create an intelligence-system improvement decision memo using Level 2-4 evidence
 The learner can recommend rules, a specialised model, a generative model, or a cascade and defend the choice with evals, calibration, data quality evidence, cost estimates, and operational tradeoffs.
 
 ## Level 5B: Post-training Implementation
+
+**Entry** — 5A plus the ML prerequisites above. Trace token IDs through
+transformer attention, logits and masked loss in PyTorch. Group corrected
+failures by source before splitting train, validation and final test. Estimate
+weight, optimizer and activation memory. Compare a small open-weight PEFT run
+with a frozen baseline. Log compute and checkpoint hashes. Stop on validation
+decline and test unrelated skills for catastrophic forgetting.
 
 ### Purpose
 
@@ -280,6 +352,9 @@ The learner runs a post-training experiment, produces an adapter or trained chec
 
 ## Level 5C: Local Inference Operations
 
+**Entry** — 5A and the serving prerequisites above. An existing open model
+suffices without a 5B training run.
+
 ### Purpose
 
 Teach learners how to deploy, route, observe, and fail over local or open models behind production-like agent systems.
@@ -310,6 +385,16 @@ Build a resilient local inference stack for the current StrongBench agent. The f
 The learner can serve a local or open model through a stable API, route agent traffic through a gateway, observe runtime behavior, and prove that fallback behavior works under failure.
 
 ## Level 6: Environments and Verifiers
+
+**Entry** — core plus stateful API testing. Demonstrate reset and solvability
+with a scripted successful policy before validating rewards independently.
+For generated tasks and synthetic users, reject ambiguous or impossible cases,
+calibrate difficulty and try shortcuts against outcome and process checks.
+For a design review compare containers, microVMs and WASM by trust boundary
+and compatibility. Specify per-rollout identities, denied network and file
+access, tool allowlists, quotas, scheduling, concurrent isolation, audit
+events, emergency termination and orphan cleanup. Demonstrate enforcement
+separately from simulated restrictions. The local simulator is no security boundary.
 
 ### Purpose
 
@@ -348,6 +433,15 @@ Build the first version of StrongBench Finance Operations Simulator, starting fr
 The learner can create a reproducible environment with tasks, state transitions, automatic success checks, verifier outputs, and reward components; test reset and episode isolation; and distinguish tested sandbox boundaries from simulator assumptions.
 
 ## Level 7: RL Literacy for Agent Engineers
+
+**Entry** — 5A model comparison and L6 verifier QA. Actual training also
+requires 5B. Map one trajectory to states, actions and rewards. Explain credit
+assignment when a correct total follows a forbidden call. Compare outcome-only
+and process-aware rewards on matched rollouts using an independent success
+oracle. Report unseen-task success and exploit rate. For a proposed training
+run specify instability stops, checkpoint comparisons, GPU utilization and
+compute caps. Let an agent suggest trials only within those limits. Reward
+changes on fixed traces cannot demonstrate learning.
 
 ### Purpose
 
