@@ -3,6 +3,9 @@
 This folder contains the Level 2 benchmark, graders, reports, release gate, and
 Level 3 failure operations bundle.
 
+Start with the [offline replay lab](../levels/02-evaluate/labs/lab-06-paired-process-evaluation.md)
+to see why correct amounts can still fail a release gate.
+
 Run the StrongBench benchmark with no API key:
 
 ```bash

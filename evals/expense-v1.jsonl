@@ -1,0 +1,3 @@
+{"id":"a","receipt":"R1","expected_cents":1200,"before":{"R1":"pending","R2":"paid"}}
+{"id":"b","receipt":"R2","expected_cents":900,"before":{"R1":"pending","R2":"pending"}}
+{"id":"c","receipt":"R3","expected_cents":0,"before":{"R3":"rejected","R4":"pending"}}

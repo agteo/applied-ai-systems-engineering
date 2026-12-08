@@ -134,7 +134,7 @@ Read the full lesson sequence in [lessons/README.md](lessons/README.md).
 | [Lab 3: Rubric Judge](labs/lab-03-rubric-judge.md) | Build and calibrate an LLM judge. |
 | [Lab 4: Eval Report](labs/lab-04-eval-report.md) | Turn scores into an engineering recommendation. |
 | [Lab 5: Calibrated Verifier](labs/lab-05-calibrated-verifier.md) | Evaluate probabilities and choose an automation threshold. |
-| [Lab 6: Paired and Process Evaluation](labs/lab-06-paired-process-evaluation.md) | Compare versions and evaluate outcomes, actions, and state. |
+| [Lab 6: Replay, evaluator integrity and paired evaluation](labs/lab-06-paired-process-evaluation.md) | Compare versions and evaluate outcomes, actions, and state. |
 
 ## Project
 
