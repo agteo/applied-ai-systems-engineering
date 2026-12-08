@@ -408,7 +408,7 @@ The course has two capstones.
 
 ### Core Practical Capstone
 
-Required for core completion. No GPU required.
+Planned core requirement. Only the three-hour prototype specification is available. No GPU required.
 
 Learners improve a flawed StrongBench Expense Agent, run paired evals, diagnose failures, make one targeted intervention, and write a release recommendation under stated constraints.
 

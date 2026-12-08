@@ -2,16 +2,16 @@
 
 The course has two capstones.
 
-The core capstone is required and does not require a GPU. The advanced capstone is optional and requires access to GPU compute.
+The proposed core assessment is designed for L1–4 and does not require a GPU. The advanced capstone is optional and requires access to GPU compute.
 
 ## Capstone 1: Core Practical
 
-Required for core completion.
+Planned core requirement. Only the three-hour prototype specification is available.
 
 Focus:
 
 ```text
-Build -> Evaluate -> Diagnose -> Data Recommendation
+Build -> Evaluate -> Diagnose -> Improve -> Release decision
 ```
 
 Learners improve a flawed StrongBench Expense Agent, run a benchmark, diagnose failures, and recommend the next data or system intervention.
