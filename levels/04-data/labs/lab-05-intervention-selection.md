@@ -73,3 +73,27 @@ Retire a version that violates authorization or fails to improve the paired
 result. Try a third phrasing before recommending adoption. Check with
 `python3 -m pytest evals/tests/test_skills.py`. Scripted behavior gives no
 estimate of real model quality.
+
+## Bounded improvement rehearsal · 60 minutes
+
+From the root, use a new directory and only the public synthetic histories.
+
+```bash
+python3 -m evals.improvement rehearse /tmp/expense-trials-01
+python3 -m evals.improvement rollback /tmp/expense-trials-01
+python3 -m pytest evals/tests/test_improvement.py
+```
+
+Read the [proposal sequence](../../../evals/improvement.py). Predict which
+changes will help before opening the ledger. Trial batches reserve episodes
+before execution. A clean run spends 12 on baseline, 48 on four development
+trials, 16 on paired validation and 24 on paired final replay. Rollback is a
+separate verification run. A logged empty context is a valid observation.
+A missing evidence record blocks the run.
+
+Submit the ledger, one rejected proposal, grouped wins and losses, the frozen
+configuration hash and the restored verdicts. Explain whether the change
+merits review. The rehearsal writes artifacts only and never updates the
+live agent. Filesystem permissions belong to the caller. Keep the public
+final split retired after inspection and use fresh families for blind work.
+No generated code, external models or unattended deployments are involved.

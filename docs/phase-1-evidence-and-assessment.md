@@ -1,6 +1,6 @@
 # Phase 1 · Engineering evidence and assessment
 
-**Planned.** The first milestone is one public, offline expense case that a
+**Original acceptance plan.** See [delivery status](december-2026-roadmap.md#delivery-status) for implementation limits. The first milestone is one public, offline expense case that a
 learner can diagnose, fix and replay. The final milestone is a dry run of the
 [three-hour practical](../capstones/core-practical/README.md) on two private
 forms. A volunteer pilot follows. Each numbered change below is a proposed PR.

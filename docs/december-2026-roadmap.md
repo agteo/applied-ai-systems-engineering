@@ -19,7 +19,7 @@ from Git. Use the content checks for current counts.
 ## Delivery plans · 16 December 2026
 
 The original P0–P2 labels describe priority. The phases below sequence the
-engineering work across those priorities. Both plans await implementation.
+engineering work across those priorities. The public exercises now run locally. See the delivery status below.
 They supersede the ordering below for assessment and improvement work.
 
 | Plan | First deliverable | Completion evidence |
@@ -27,10 +27,18 @@ They supersede the ordering below for assessment and improvement work.
 | [Phase 1 · Engineering evidence and assessment](phase-1-evidence-and-assessment.md) | Replay a correct quote with an unauthorized attempt against the simulator | Independent release checks, practice CLI, two private dry runs and a pilot decision |
 | [Phase 2 · Memory, context and bounded improvement](phase-2-memory-and-improvement.md) | Diagnose a missing policy update across sessions | Paired retrieval and skill comparisons, bounded trial record and verified rollback |
 
-Start with 1.1. After that, 1.2, 1.3 and 2.1 can proceed independently.
-Keep the assessment forms out of all learning experiments. Defer autonomous
-trials until pilot review. The remaining research, career, L6 and training
-items below retain their original scope.
+### Delivery status
+
+- 1.1–1.3 include [instrumented quotes, paired release evidence](../evals/README.md)
+  and [38 diagnosis cases](../levels/03-diagnose/labs/lab-01-trace-annotation.md).
+  The 100-task benchmark remains output-only for application state.
+- 1.4–1.5 include a [public practical and two automated rehearsals](../capstones/core-practical/README.md).
+  The human pilot is on hold pending isolated workers, private policy families
+  and independent reviewers. No certification claims.
+- 2.1–2.4 include [scoped memory](../levels/01-build/labs/lab-06-harness-portability.md)
+  and [retrieval, skill and bounded improvement exercises](../levels/04-data/labs/lab-05-intervention-selection.md).
+  The proposal sequence is fixed for offline rehearsal. Autonomous trials,
+  live models and adoption remain outside this release.
 
 For every implementation PR, run the relevant focused tests, then the full
 offline suite and content checks from the repository root in a test environment.

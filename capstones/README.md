@@ -6,7 +6,7 @@ The proposed core assessment is designed for L1–4 and does not require a GPU. 
 
 ## Capstone 1: Core Practical
 
-Planned core requirement. Only the three-hour prototype specification is available.
+The three-hour public practice form runs locally. Independent administration and human piloting remain pending.
 
 Focus:
 

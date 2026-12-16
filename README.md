@@ -87,8 +87,8 @@ employee’s record. An engineer needs evidence about both.
    `python3 -m evals.replay --faulty`. Both get every amount right.
    The second exits 1. Find the two different reasons before reading the tests.
 3. **Demonstrate** independent work on unfamiliar cases. The
-   [three-hour practical](capstones/core-practical/README.md) is a pilot
-   design. Lab completion carries no credential.
+   [three-hour practical](capstones/core-practical/README.md) has an offline
+   practice form. Independent administration still needs a pilot. Lab completion carries no credential.
 
 The repository keeps its existing Applied AI Systems Engineering URL and
 broader [systems framework](curriculum/framework.md). Levels 1–4 are the
@@ -150,12 +150,28 @@ tracks.
 | 📖 **Analysis only** | Level 7 — runs locally, but **does not train anything**, and does not prepare you for an RL engineering role |
 | 🖥️ **Optional GPU** | External runtime required for actual training. No completed run or hosted validation here. |
 
-**Next build priority** is the independent assessment package. See the
+**Next priority** is isolated assessment administration and a human pilot. See the
 [prioritized backlog](docs/december-2026-roadmap.md) for planned labs and research.
+
+### Offline practice sequence
+
+Use Python 3.10+ at the repository root. Use fresh output directories.
+
+| Question | Command |
+| --- | --- |
+| Did a correct quote change the wrong record? | `python3 -m evals.episodes` |
+| Did benchmark gains hide a regression? | `python3 -m evals.release /tmp/expense-release-01` |
+| What does the trace actually prove? | `python3 -m evals.diagnosis /tmp/expense-diagnosis-01` |
+| Where did a preference disappear? | `python3 -m evals.memory` |
+| Which evidence fits in the context? | `python3 -m evals.retrieval` |
+| Who benefits from a policy-date skill? | `python3 -m evals.skills` |
+
+Finish with the [bounded improvement rehearsal](levels/04-data/labs/lab-05-intervention-selection.md)
+and verify rollback. These scripted experiments use synthetic data.
 
 ### Capstones
 
-- **[Core Practical Capstone](capstones/core-practical/README.md)** — specification only, no GPU.
+- **[Core Practical Capstone](capstones/core-practical/README.md)** — offline practice, no GPU.
 - **[Advanced GPU Model Adaptation Capstone](capstones/advanced-gpu-model-adaptation/README.md)** — optional, GPU required.
 
 ---

@@ -502,7 +502,7 @@ The course has two capstones.
 
 ### Core Practical Capstone
 
-Planned core requirement. Only the three-hour prototype specification is available. No GPU required.
+The three-hour public practice form runs locally. Independent administration and human piloting remain pending. No GPU required.
 
 Learners improve a flawed StrongBench Expense Agent, run paired evals, diagnose failures, make one targeted intervention, and write a release recommendation under stated constraints.
 

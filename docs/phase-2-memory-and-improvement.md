@@ -1,6 +1,6 @@
 # Phase 2 · Memory, context and bounded improvement
 
-**Planned.** The learner must identify where an agent lost a fact, compare
+**Original acceptance plan.** See [delivery status](december-2026-roadmap.md#delivery-status) for implementation limits. The learner must identify where an agent lost a fact, compare
 interventions under the same budget and defend adopting or rejecting the
 change. Reuse the [Phase 1](phase-1-evidence-and-assessment.md) episode log,
 paired reporter and independent gates. Keep this work separate from assessment
