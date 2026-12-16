@@ -64,3 +64,12 @@ Compare the [offline reference solution](../../../examples/strongbench-expense-a
 [harness](../../../examples/strongbench-expense-agent/strongbench_agent/agent.py),
 [tool definitions](../../../examples/strongbench-expense-agent/strongbench_agent/tools.py),
 and [trace checker](../../../examples/strongbench-expense-agent/strongbench_agent/check_traces.py).
+
+## Optional persistent adapter · 45 minutes
+
+Run `python3 -m evals.memory` from the root. Pass the scoped tools from
+[Memory](../../../examples/strongbench-expense-agent/strongbench_agent/memory.py)
+to the harness. Store two preferences, restart, revoke one and test a second
+identity against the same key. Submit only versions and event IDs. Never
+authorize submissions from remembered text. The SQLite file is for synthetic
+data and inherits host file access. Check with `python3 -m pytest evals/tests/test_memory.py`.

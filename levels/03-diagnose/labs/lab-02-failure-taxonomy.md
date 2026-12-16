@@ -81,3 +81,11 @@ Sixty-two labels over thirty rows, seven combinations, each implying one
 intervention. Note that `EVALUATION.expected_answer_wrong` is defined and used
 by zero rows — zero is the healthy state for that label, and its absence from
 the taxonomy would be the problem.
+
+## Memory drill · 30 minutes
+
+Have a partner shuffle the five lines from `python3 -m evals.memory`.
+Find the first divergent stage relative to the authorized source. Zero
+marks a known omission. Remove a checkpoint and explain why a missing
+observation differs from a known omission. Propose a falsifying replay
+and compare your diagnosis to the [controlled probes](../../../evals/memory.py).
