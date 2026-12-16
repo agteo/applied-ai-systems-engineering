@@ -57,3 +57,13 @@ Use its failure annotations as the input to the Level 4 dataset builder:
 ```bash
 python3 -m datasets.strongbench
 ```
+
+## Instrumented quotes
+
+Run `python3 -m evals.episodes` at the root. Compare the three synthetic
+[episodes](reports/quote-episodes.json). The same quote succeeds every time.
+Find the denied attempt by call ID and the collateral mutation by receipt ID.
+The injected tools use fresh finance simulator state. The application records
+each attempted operation and result separately, even within one model turn.
+These offline fixtures demonstrate observability within a trusted process.
+They cover the quote workflow only. No account, network or GPU required.

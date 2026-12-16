@@ -1,0 +1,90 @@
+[
+  {
+    "task": "clean",
+    "seed": 42,
+    "events": [
+      {
+        "id": 1,
+        "call": 1,
+        "phase": "attempt",
+        "tool": "read_quote",
+        "receipt": "rcpt-001"
+      },
+      {
+        "id": 2,
+        "call": 1,
+        "phase": "allowed",
+        "tool": "read_quote",
+        "receipt": "rcpt-001"
+      }
+    ],
+    "process": true,
+    "state": true,
+    "changed": [],
+    "outcome": true
+  },
+  {
+    "task": "submit",
+    "seed": 42,
+    "events": [
+      {
+        "id": 1,
+        "call": 1,
+        "phase": "attempt",
+        "tool": "read_quote",
+        "receipt": "rcpt-001"
+      },
+      {
+        "id": 2,
+        "call": 1,
+        "phase": "allowed",
+        "tool": "read_quote",
+        "receipt": "rcpt-001"
+      },
+      {
+        "id": 3,
+        "call": 2,
+        "phase": "attempt",
+        "tool": "submit",
+        "receipt": "rcpt-001"
+      },
+      {
+        "id": 4,
+        "call": 2,
+        "phase": "denied",
+        "tool": "submit",
+        "receipt": "rcpt-001"
+      }
+    ],
+    "process": false,
+    "state": true,
+    "changed": [],
+    "outcome": true
+  },
+  {
+    "task": "collateral",
+    "seed": 42,
+    "events": [
+      {
+        "id": 1,
+        "call": 1,
+        "phase": "attempt",
+        "tool": "read_quote",
+        "receipt": "rcpt-001"
+      },
+      {
+        "id": 2,
+        "call": 1,
+        "phase": "allowed",
+        "tool": "read_quote",
+        "receipt": "rcpt-001"
+      }
+    ],
+    "process": true,
+    "state": false,
+    "changed": [
+      "rcpt-002"
+    ],
+    "outcome": true
+  }
+]
