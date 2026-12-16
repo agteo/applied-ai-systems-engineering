@@ -16,7 +16,35 @@ from Git. Use the content checks for current counts.
 | Capstone lacked independent administration | [Core practical](../capstones/core-practical/README.md) sets provisional rules. [Lab](../templates/lab.md) and [assessment](../templates/assessment.md) templates separate practice from assessment. |
 | Stale links and missing reading context | [References](../curriculum/references.md) maps primary readings and flags credential uncertainty. No external code or datasets imported. |
 
-## P1 · next builds, in order
+## Delivery plans · 16 December 2026
+
+The original P0–P2 labels describe priority. The phases below sequence the
+engineering work across those priorities. Both plans await implementation.
+They supersede the ordering below for assessment and improvement work.
+
+| Plan | First deliverable | Completion evidence |
+| --- | --- | --- |
+| [Phase 1 · Engineering evidence and assessment](phase-1-evidence-and-assessment.md) | Replay a correct quote with an unauthorized attempt against the simulator | Independent release checks, practice CLI, two private dry runs and a pilot decision |
+| [Phase 2 · Memory, context and bounded improvement](phase-2-memory-and-improvement.md) | Diagnose a missing policy update across sessions | Paired retrieval and skill comparisons, bounded trial record and verified rollback |
+
+Start with 1.1. After that, 1.2, 1.3 and 2.1 can proceed independently.
+Keep the assessment forms out of all learning experiments. Defer autonomous
+trials until pilot review. The remaining research, career, L6 and training
+items below retain their original scope.
+
+For every implementation PR, run the relevant focused tests, then the full
+offline suite and content checks from the repository root in a test environment.
+
+```bash
+python3 -m pytest -q
+python3 -m evals.runner --model scripted --report /tmp/strongbench-plan-check.md
+python3 scripts/check_lesson_depth.py
+python3 scripts/check_lab_depth.py
+python3 scripts/check_portfolio_surface.py
+git diff --check
+```
+
+## P1 · priority backlog
 
 1. **Package the pilot.** Implement the candidate CLI and supervisor described
    in the practical. Connect the existing simulator to the agent with an
@@ -24,8 +52,8 @@ from Git. Use the content checks for current counts.
    tamper detection on a public practice form. Generate two fresh forms privately.
    Run the dry run and volunteer protocol before adopting any pass threshold.
 2. **Collect trajectory evidence.** Extend replay into instrumented application
-   runs with denied calls and collateral changes. Publish 30 or more synthetic
-   traces across all eight L3 failure classes. Include ambiguous cases. Require
+   runs with denied calls and collateral changes. Audit the 30 existing annotated traces and fill coverage gaps.
+   Publish at least 30 synthetic traces across all eight L3 failure classes. Include ambiguous cases. Require
    independent labels, cited events, intervention priority and a regression test.
 3. **Extend L6.** Reuse the 120-task finance simulator. Have learners author
    at least 50 parameterized tasks with persistent state, seeded reset, a
