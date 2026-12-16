@@ -45,3 +45,18 @@ Use the [failure report](../../../evals/operations/strongbench/failure-report.md
 [experiment record](../../../evals/operations/strongbench/intervention-experiment.md),
 [dataset card](../../../datasets/strongbench/dataset-card.md), and
 [Level 5 decision materials](../../../model_improvement/strongbench/).
+
+## Retrieval experiment · one hour
+
+Run `python3 -m evals.retrieval` from the root. Use the synthetic development
+histories only. Compare keyword overlap, BM25 and source-linked summaries.
+Each query requests three documents. Compare 2048 and 8192 UTF-8 bytes,
+source hits before and after dropping oversized documents, incorrect limits,
+irrelevant bytes and p95. Byte counts cover serialized evidence objects,
+excluding message envelopes. Timing varies locally. The synthetic keyword
+ranker adapts the original policy scoring to dated fixtures.
+
+Change one source, replay a repeated query and check cache refresh with
+`python3 -m pytest evals/tests/test_retrieval.py`. Explain which intervention
+fixes the first lost fact. These toy rankings do not establish a production
+winner. Keep the validation and final families closed during selection.
