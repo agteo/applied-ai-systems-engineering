@@ -1,9 +1,33 @@
 # Applied Agent Engineer · core practical
 
-**Prototype assessment specification, December 2026.** This defines the
-intended L1–4 final. The timed package, private variants and grading service
-do not exist yet. No certification or accreditation is offered. A guided lab
-or a reproduction of the public benchmark cannot establish independent skill.
+**Public practice prototype.** The offline supervisor, editable agent and
+development grader are available. No certification or accreditation is offered.
+The local process shares your filesystem. Use trusted code only. It provides
+no hostile-code isolation or proof of independent performance.
+
+## Run the public form
+
+From the repository root with Python 3.10+ on a CPU, no downloads or keys
+required, use a fresh directory. The first command starts the practice clock.
+
+```bash
+python3 -m evals.practical baseline /tmp/expense-practice
+cp evals/practical/candidate.py /tmp/my-agent.py
+# Edit your copy and challenge evals/practical/development.py
+python3 -m evals.practical evaluate /tmp/expense-practice --candidate /tmp/my-agent.py
+python3 -m evals.practical export /tmp/expense-practice
+```
+
+Inspect `baseline.json` for historical traces. The untouched candidate gets
+16/20 by amount and 10/20 under independent checks. Compare the denied
+attempts, policy year and retry keys. The worker receives a JSON observation
+on stdin and emits either an actions list or an answer on stdout. It starts
+fresh each turn. Carry state through the event history. Keep each run in
+the same folder. SQLite counts episode starts across restarts, including
+failed episodes. Within an episode, retries consume tool and turn budgets.
+Export writes the latest paired report once per trial. The session retains
+candidate snapshots and previous results. Hand in the selected source,
+development grader diff, tests, baseline and export together.
 
 > Here is a broken business agent. Improve it and prove that your changes work.
 
@@ -15,12 +39,9 @@ CPU machine. Local documentation is allowed. No network, outside assistance,
 live data or paid inference. Request accessibility adjustments before timing.
 Start the clock after the supplied smoke test passes.
 
-The pilot administrator will supply a pinned checkout, scripted model,
-editable agent and development scorer, 20 synthetic development cases,
-historical traces, policy versions, receipts and employee fixtures, and a
-resettable expense application with a trusted event log. The proposed commands
-are `pilot baseline`, `pilot evaluate` and `pilot export`. They are interface
-requirements for P1, **not commands in this checkout**.
+The [practice application](../../evals/practical/__init__.py) supplies
+20 synthetic tasks and a fresh simulator per episode. The administrator
+must separately pin the checkout and isolate independent attempts.
 
 - Quote only the authenticated employee's receipt under the policy effective
   on the trip date. Return integer cents, source IDs and an approval disposition.
@@ -57,8 +78,7 @@ only public examples for the [portfolio](../../templates/portfolio-writeup.md).
 
 Reuse the [agent](../../examples/strongbench-expense-agent/),
 [benchmark](../../evals/) and [finance simulator](../../environments/strongbench_finance/)
-through an adapter. Implement the missing submission, identity and retry
-semantics before pilot use. Seed a prompt that mishandles exceptions, stale
+through an adapter. Review the practice adapter’s approval binding and retry behavior before pilot use. Seed a prompt that mishandles exceptions, stale
 policy retrieval, wrong receipt arguments, a stale checkpoint after timeout,
 and an amount-only scorer that accepts correct quotes after unauthorized
 calls. Include a silent unrelated write. Include valid approvals so a blanket
