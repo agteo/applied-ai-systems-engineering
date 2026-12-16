@@ -32,3 +32,12 @@ jobs:
 
       - name: Fail if the committed calibration bundle drifted
         run: git diff --exit-code evals/verifier_calibration/strongbench
+
+      - name: Compare approved outcomes and instrumented quotes
+        run: python -m evals.release release-report
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-report-${{ matrix.python-version }}
+          path: release-report/

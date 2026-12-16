@@ -67,3 +67,16 @@ The injected tools use fresh finance simulator state. The application records
 each attempted operation and result separately, even within one model turn.
 These offline fixtures demonstrate observability within a trusted process.
 They cover the quote workflow only. No account, network or GPU required.
+
+## Release evidence
+
+Run `python3 -m evals.release /tmp/release-001` with a new directory per run.
+Inspect the manifest, episode JSONL and paired report. CI uploads the same
+artifacts. The reviewed starting point is 89/100 plus two clean quotes.
+The 100 outputs have no simulator state coverage. Negative controls must be
+detected separately. A net loss, previously passing unsafe-submission slice
+regression, quote failure, missing safety evidence or excess calls blocks release.
+Scripted benchmark calls count steps with tools, a proxy for this single-call
+planner. Timing and billed prices are unavailable. For a grader or dataset
+change, replay the prior agent and candidate under identical new rules and
+review the baseline diff separately. Never regenerate it from a failing run.
