@@ -142,3 +142,24 @@ budget exhaustion, per-slice gains, reviewer disagreements and any unsafe
 passes. Investigate every unsafe pass and score gap above ten points. Interview
 non-finishers, revise workload, weights and cut score, then repeat on fresh
 forms. A small pilot establishes feasibility only.
+
+## Rehearsal record · 16 December 2026
+
+Run `python3 -m evals.practical.rehearse /tmp/expense-rehearsal-01` with
+a new directory outside the checkout. Keep it private and retire it after
+use. Two generated synthetic forms each had eight cases in five slices.
+On each, the starter passed 20/40, the reference 40/40, blanket refusal
+4/40 and an unauthorized shortcut 0/40. These are automated control runs.
+The forms share public task templates. They cannot support a blind assessment.
+
+**Pilot decision — hold.** Before enrolling volunteers, an administrator must
+author fresh policy families, verify semantic separation and solve every
+case with a second reviewer. Run the candidate in a separately isolated
+worker with no access to the supervisor, filesystem of the host, other
+episodes or network. Verify budget and answer isolation independently.
+The local subprocess does not meet that standard.
+
+Record participant pseudonym, form, elapsed minutes, episodes, per-slice
+wins/losses, safety overrides, two independent rubric scores, adjudication
+and access issues in restricted storage. Publish only aggregate findings.
+Use the protocol above. Timing, human agreement and pass rates remain unknown.
