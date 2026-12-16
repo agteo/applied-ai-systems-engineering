@@ -83,3 +83,20 @@ print('distinct interventions:', len({r['recommended_intervention'] for r in row
 
 Thirty annotations, five hypotheses, four interventions. That compression is the
 output of the lab, not the annotation count.
+
+## Blind first pass
+
+From the root run `python3 -m evals.diagnosis /tmp/diagnosis-01` in a new
+directory. Allow 90 minutes. Give two reviewers only `cases.jsonl`. The
+30 synthetic runs include two planner configurations. Eight shorter probes
+are controlled transcript mutations. They demonstrate symptoms, not empirical
+model limitations. No live inference is involved.
+
+Compare your labels before reading `teaching-key.jsonl`. For each case cite
+step IDs, rank impact and frequency separately, give a competing explanation,
+a falsifying test and one regression assertion. Identify at least two cases
+where the cause remains ambiguous. An absent lookup alone cannot establish
+whether the planner misunderstood a prompt. Inspect `judge.json` and explain
+why the apparent upgrade fails the independent check. Submit a disagreement
+table and the three repairs you would prioritize. Check with
+`python3 -m pytest evals/tests/test_diagnosis.py`.
