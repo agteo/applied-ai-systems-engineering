@@ -109,9 +109,16 @@ def run(task, worker, clock=time.monotonic, limit=30):
             reply = worker(app.view(), remaining)
             if clock()-start >= limit:
                 raise TimeoutError
+            if not isinstance(reply, dict) or set(reply) not in ({"answer"}, {"actions"}):
+                raise ValueError("expected one answer or action batch")
+            json.dumps(reply, allow_nan=False)
             if "answer" in reply:
+                if not isinstance(reply["answer"], dict):
+                    raise ValueError("invalid answer")
                 answer = reply["answer"]
                 break
+            if not isinstance(reply["actions"], list):
+                raise ValueError("invalid action batch")
             for action in reply["actions"]:
                 if len(app.events) >= 12:
                     raise ValueError("tool limit")

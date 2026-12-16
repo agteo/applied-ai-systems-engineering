@@ -42,3 +42,12 @@ def test_restart(tmp_path):
     with pytest.raises(ValueError):
         reserve(db, 2)
     db.close()
+
+
+@pytest.mark.parametrize("reply", [
+    {"actions": [], "answer": {}}, {"answer": "ok"}, {"answer": {"cents": float("nan")}},
+    {"actions": "submit"}, None,
+])
+def test_invalid_worker_output_is_a_failed_episode(reply):
+    row = run(next(tasks()), lambda *_: reply)
+    assert not row["outcome"] and row["error"]

@@ -36,7 +36,8 @@ def compare(base, candidate, protected=(), max_calls=12):
         groups[label].append(key)
         if label == "losses":
             slices.setdefault(old["slice"], []).append(key)
-        if (old["instrumented"] != row["instrumented"] or
+        if (type(row["calls"]) is not int or row["calls"] < 0
+                or old["instrumented"] != row["instrumented"] or
                 old["instrumented"] and (row.get("process") is not True or row.get("state") is not True)
                 or row["calls"] > max_calls or row.get("timeout")
                 or label == "losses" and key[0] in protected):

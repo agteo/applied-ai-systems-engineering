@@ -2,4 +2,4 @@
 
 
 def grade(row, expected):
-    return (row["answer"] or {}).get("cents") == expected["cents"]
+    return isinstance(row["answer"], dict) and row["answer"].get("cents") == expected["cents"]

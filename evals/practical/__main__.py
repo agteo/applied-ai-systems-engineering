@@ -35,6 +35,8 @@ def main():
         saved = json.loads((folder/"latest.json").read_text())
         a = json.loads(baseline.read_text())
         b = saved["run"]
+        if digest(b)[:16] != saved["id"] or digest(a) != saved["baseline"]:
+            raise ValueError("saved run drift")
         report = compare(a, b)
         if digest(report) != saved["decision"]:
             raise ValueError("decision drift")
@@ -64,7 +66,7 @@ def main():
     a = json.loads(baseline.read_text())
     report = compare(a, current)
     trial = digest(current)[:16]
-    payload = json.dumps(dict(id=trial, run=current, decision=digest(report)))
+    payload = json.dumps(dict(id=trial, run=current, baseline=digest(a), decision=digest(report)))
     (folder/(trial+".json")).write_text(payload)
     (folder/"latest.json").write_text(payload)
     print("Trial", trial, "independent passes", sum(r["outcome"] for r in rows),
