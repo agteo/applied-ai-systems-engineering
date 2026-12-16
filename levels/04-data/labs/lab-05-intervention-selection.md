@@ -60,3 +60,16 @@ Change one source, replay a repeated query and check cache refresh with
 `python3 -m pytest evals/tests/test_retrieval.py`. Explain which intervention
 fixes the first lost fact. These toy rankings do not establish a production
 winner. Keep the validation and final families closed during selection.
+
+## Skill ablation · 45 minutes
+
+Run `python3 -m evals.skills`. The [versioned skill](../../../evals/skills.py)
+takes a meal request and trip year and selects the effective policy. Compare
+on and off with two scripted adapters and two phrasings on each of 12
+development histories. Report the 12 grouped changes alongside the 48 pairs.
+Identify one adapter already selecting the correct year. Compare overhead,
+missed historical activations and unnecessary activations on unrelated prompts.
+Retire a version that violates authorization or fails to improve the paired
+result. Try a third phrasing before recommending adoption. Check with
+`python3 -m pytest evals/tests/test_skills.py`. Scripted behavior gives no
+estimate of real model quality.
