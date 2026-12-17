@@ -1,4 +1,5 @@
 """Admin-only Docker preflight. Executes only the fixed synthetic probe below."""
+
 import json
 import secrets
 import subprocess
@@ -30,34 +31,75 @@ marker.write_text("synthetic")
 print(json.dumps(checks))
 """
 
-CHECKS = {"unprivileged", "no_new_privileges", "read_only", "network_off",
-          "no_docker_socket", "empty_scratch", "input_only"}
+CHECKS = {
+    "unprivileged",
+    "no_new_privileges",
+    "read_only",
+    "network_off",
+    "no_docker_socket",
+    "empty_scratch",
+    "input_only",
+}
 
 
 def preflight(image):
     """Resolve the local image to an immutable ID before running any probes."""
     info = subprocess.run(
         ["docker", "image", "inspect", "--format", "{{json .}}", "--", image],
-        capture_output=True, check=True, text=True, timeout=15)
+        capture_output=True,
+        check=True,
+        text=True,
+        timeout=15,
+    )
     metadata = json.loads(info.stdout)
     if metadata["Config"].get("Volumes"):
-        raise ValueError("choose an administrator-reviewed image without implicit volumes")
+        raise ValueError(
+            "choose an administrator-reviewed image without implicit volumes"
+        )
     image_id = metadata["Id"]
     sample = Application(next(tasks())).view()
     for _ in range(2):
         name = "expense-preflight-" + secrets.token_hex(12)
         cmd = [
-            "docker", "run", "--pull=never", "--rm", "--name", name, "-i",
-            "--network=none", "--read-only", "--user=65534:65534", "--cap-drop=ALL",
-            "--security-opt=no-new-privileges", "--pids-limit=16", "--memory=128m",
-            "--cpus=0.5", "--tmpfs=/tmp:rw,noexec,nosuid,size=4m", "--entrypoint=python3",
-            image_id, "-I", "-B", "-c", PROBE,
+            "docker",
+            "run",
+            "--pull=never",
+            "--rm",
+            "--name",
+            name,
+            "-i",
+            "--network=none",
+            "--read-only",
+            "--user=65534:65534",
+            "--cap-drop=ALL",
+            "--security-opt=no-new-privileges",
+            "--pids-limit=16",
+            "--memory=128m",
+            "--cpus=0.5",
+            "--tmpfs=/tmp:rw,noexec,nosuid,size=4m",
+            "--entrypoint=python3",
+            image_id,
+            "-I",
+            "-B",
+            "-c",
+            PROBE,
         ]
         try:
-            result = subprocess.run(cmd, input=json.dumps(sample), capture_output=True,
-                                    text=True, check=True, timeout=30)
+            result = subprocess.run(
+                cmd,
+                input=json.dumps(sample),
+                capture_output=True,
+                text=True,
+                check=True,
+                timeout=30,
+            )
         except subprocess.TimeoutExpired:
-            subprocess.run(["docker", "rm", "-f", name], capture_output=True, timeout=15)
+            subprocess.run(
+                ["docker", "rm", "-f", name],
+                check=False,
+                capture_output=True,
+                timeout=15,
+            )
             raise
         checks = json.loads(result.stdout)
         if set(checks) != CHECKS or not all(v is True for v in checks.values()):
