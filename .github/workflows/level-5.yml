@@ -30,6 +30,9 @@ jobs:
       - name: Run model-improvement tests
         run: python -m pytest evals/tests datasets/tests model_improvement/tests
 
+      - name: Replay the gateway failover and rollback drill
+        run: python3 -m model_improvement.gateway --check
+
       - name: Build StrongBench model-improvement bundle
         run: python3 -m model_improvement.strongbench
 

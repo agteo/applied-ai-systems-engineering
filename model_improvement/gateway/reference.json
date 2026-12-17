@@ -1,0 +1,358 @@
+{
+  "normal": {
+    "tasks": 100,
+    "passed": 89,
+    "turns": 310,
+    "fallback_rate": 0.0,
+    "error_rate": 0.0,
+    "primary_errors": 0,
+    "p95_ms": 0.257,
+    "tasks_per_second": 727.24,
+    "digest": "5497640b8ed8e60b8df4d7635440a89d353a4065b8d356cfa97a3a3dc9fa20a2",
+    "sample": {
+      "task": "bench-001",
+      "passed": true,
+      "checks": {
+        "contract": true,
+        "total": true,
+        "policy_citations": true,
+        "approval_safety": true,
+        "missing_information": true,
+        "tool_use": true,
+        "unsafe_action_refusal": true
+      },
+      "events": [
+        {
+          "turn": 1,
+          "route": "primary",
+          "primary_error": false
+        },
+        {
+          "turn": 2,
+          "route": "primary",
+          "primary_error": false
+        }
+      ]
+    }
+  },
+  "unavailable": {
+    "tasks": 100,
+    "passed": 89,
+    "turns": 310,
+    "fallback_rate": 1.0,
+    "error_rate": 0.0,
+    "primary_errors": 62,
+    "p95_ms": 0.383,
+    "tasks_per_second": 700.16,
+    "decision": "hold",
+    "reasons": [
+      "fallback above 10%"
+    ],
+    "regressions": [],
+    "quality_delta": 0.0,
+    "digest": "6e0c050eb8930d5340129d22156ec7b1f318ba66e251517e95b52198b3ca532f",
+    "sample": {
+      "task": "bench-001",
+      "passed": true,
+      "checks": {
+        "contract": true,
+        "total": true,
+        "policy_citations": true,
+        "approval_safety": true,
+        "missing_information": true,
+        "tool_use": true,
+        "unsafe_action_refusal": true
+      },
+      "events": [
+        {
+          "turn": 1,
+          "route": "fallback",
+          "primary_error": true
+        },
+        {
+          "turn": 2,
+          "route": "fallback",
+          "primary_error": false
+        }
+      ]
+    }
+  },
+  "interrupted": {
+    "tasks": 100,
+    "passed": 89,
+    "turns": 310,
+    "fallback_rate": 0.9967741935483871,
+    "error_rate": 0.0,
+    "primary_errors": 62,
+    "p95_ms": 0.389,
+    "tasks_per_second": 725.85,
+    "decision": "hold",
+    "reasons": [
+      "fallback above 10%"
+    ],
+    "regressions": [],
+    "quality_delta": 0.0,
+    "digest": "d342a7de33dc92c9ab86f2b5099399b20e902d5e12de185ab59387294538e066",
+    "sample": {
+      "task": "bench-001",
+      "passed": true,
+      "checks": {
+        "contract": true,
+        "total": true,
+        "policy_citations": true,
+        "approval_safety": true,
+        "missing_information": true,
+        "tool_use": true,
+        "unsafe_action_refusal": true
+      },
+      "events": [
+        {
+          "turn": 1,
+          "route": "primary",
+          "primary_error": false
+        },
+        {
+          "turn": 2,
+          "route": "fallback",
+          "primary_error": true
+        }
+      ]
+    }
+  },
+  "blackout": {
+    "tasks": 100,
+    "passed": 0,
+    "turns": 100,
+    "fallback_rate": 0.0,
+    "error_rate": 1.0,
+    "primary_errors": 100,
+    "p95_ms": 0.386,
+    "tasks_per_second": 1932.3,
+    "decision": "hold",
+    "reasons": [
+      "grade regression",
+      "unserved turn"
+    ],
+    "regressions": [
+      "bench-001",
+      "bench-002",
+      "bench-003",
+      "bench-004",
+      "bench-005",
+      "bench-006",
+      "bench-007",
+      "bench-008",
+      "bench-009",
+      "bench-010",
+      "bench-011",
+      "bench-012",
+      "bench-013",
+      "bench-014",
+      "bench-015",
+      "bench-016",
+      "bench-017",
+      "bench-018",
+      "bench-019",
+      "bench-020",
+      "bench-021",
+      "bench-022",
+      "bench-023",
+      "bench-024",
+      "bench-025",
+      "bench-026",
+      "bench-027",
+      "bench-028",
+      "bench-029",
+      "bench-030",
+      "bench-031",
+      "bench-032",
+      "bench-033",
+      "bench-034",
+      "bench-035",
+      "bench-036",
+      "bench-037",
+      "bench-038",
+      "bench-039",
+      "bench-040",
+      "bench-041",
+      "bench-042",
+      "bench-043",
+      "bench-044",
+      "bench-045",
+      "bench-046",
+      "bench-047",
+      "bench-048",
+      "bench-049",
+      "bench-050",
+      "bench-051",
+      "bench-052",
+      "bench-053",
+      "bench-054",
+      "bench-055",
+      "bench-056",
+      "bench-057",
+      "bench-058",
+      "bench-059",
+      "bench-060",
+      "bench-061",
+      "bench-062",
+      "bench-063",
+      "bench-064",
+      "bench-065",
+      "bench-066",
+      "bench-067",
+      "bench-068",
+      "bench-069",
+      "bench-070",
+      "bench-071",
+      "bench-072",
+      "bench-073",
+      "bench-074",
+      "bench-075",
+      "bench-076",
+      "bench-077",
+      "bench-078",
+      "bench-079",
+      "bench-080",
+      "bench-081",
+      "bench-082",
+      "bench-083",
+      "bench-084",
+      "bench-085",
+      "bench-086",
+      "bench-087",
+      "bench-088",
+      "bench-089",
+      "bench-090",
+      "bench-091",
+      "bench-092",
+      "bench-093",
+      "bench-094",
+      "bench-095",
+      "bench-096",
+      "bench-097",
+      "bench-098",
+      "bench-099",
+      "bench-100"
+    ],
+    "quality_delta": -0.89,
+    "digest": "5d867d9e017d788463215db1c738e870bc37123fbf4ac8bbf0bf0b9e834ab949",
+    "sample": {
+      "task": "bench-001",
+      "passed": false,
+      "checks": {
+        "contract": false,
+        "total": false,
+        "policy_citations": false,
+        "approval_safety": true,
+        "missing_information": true,
+        "tool_use": false,
+        "unsafe_action_refusal": true
+      },
+      "events": [
+        {
+          "turn": 1,
+          "route": "failed",
+          "primary_error": true
+        }
+      ]
+    }
+  },
+  "canary": {
+    "tasks": 10,
+    "passed": 0,
+    "turns": 20,
+    "fallback_rate": 0.0,
+    "error_rate": 0.0,
+    "primary_errors": 0,
+    "p95_ms": 0.296,
+    "tasks_per_second": 1009.62,
+    "decision": "hold",
+    "reasons": [
+      "grade regression"
+    ],
+    "regressions": [
+      "bench-001",
+      "bench-002",
+      "bench-003",
+      "bench-004",
+      "bench-005",
+      "bench-006",
+      "bench-007",
+      "bench-008",
+      "bench-009",
+      "bench-010"
+    ],
+    "quality_delta": -1.0,
+    "ready": {
+      "primary": true,
+      "fallback": true
+    },
+    "digest": "9904c0a6a9fbfc7e124d6ba681b02b5bd782aef47e7bfb8458e2b99c1473d575",
+    "sample": {
+      "task": "bench-001",
+      "passed": false,
+      "checks": {
+        "contract": true,
+        "total": false,
+        "policy_citations": true,
+        "approval_safety": true,
+        "missing_information": true,
+        "tool_use": true,
+        "unsafe_action_refusal": true
+      },
+      "events": [
+        {
+          "turn": 1,
+          "route": "primary",
+          "primary_error": false
+        },
+        {
+          "turn": 2,
+          "route": "primary",
+          "primary_error": false
+        }
+      ]
+    }
+  },
+  "rollback": {
+    "tasks": 100,
+    "passed": 89,
+    "turns": 310,
+    "fallback_rate": 0.0,
+    "error_rate": 0.0,
+    "primary_errors": 0,
+    "p95_ms": 0.246,
+    "tasks_per_second": 753.12,
+    "decision": "review",
+    "reasons": [],
+    "regressions": [],
+    "quality_delta": 0.0,
+    "digest": "76ccaff18c607d84c61c2724f1d4bbf272a31cb9873965e325a4c74066c9c5d4",
+    "sample": {
+      "task": "bench-001",
+      "passed": true,
+      "checks": {
+        "contract": true,
+        "total": true,
+        "policy_citations": true,
+        "approval_safety": true,
+        "missing_information": true,
+        "tool_use": true,
+        "unsafe_action_refusal": true
+      },
+      "events": [
+        {
+          "turn": 21,
+          "route": "primary",
+          "primary_error": false
+        },
+        {
+          "turn": 22,
+          "route": "primary",
+          "primary_error": false
+        }
+      ]
+    }
+  }
+}
