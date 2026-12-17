@@ -1,0 +1,84 @@
+{
+  "Matched reviews": {
+    "status": "provisional only",
+    "scope": "Prototype pilot feedback only. No credential issued.",
+    "total": 89,
+    "competencies": {
+      "Held-out improvement": {
+        "points": 20,
+        "maximum": 25
+      },
+      "Evaluation integrity": {
+        "points": 20,
+        "maximum": 20
+      },
+      "Diagnosis": {
+        "points": 17,
+        "maximum": 20
+      },
+      "Regression prevention": {
+        "points": 15,
+        "maximum": 15
+      },
+      "Cost and latency": {
+        "points": 7,
+        "maximum": 10
+      },
+      "Reproducibility": {
+        "points": 10,
+        "maximum": 10
+      }
+    },
+    "net_gain": 4,
+    "cases": 40,
+    "next_steps": [
+      "Check lost cases and test the change on a fresh workflow.",
+      "Tie one failure to a state change and test a competing explanation.",
+      "Compare calls and p95 on matched attempts, including failures."
+    ]
+  },
+  "No net improvement": {
+    "status": "below threshold",
+    "scope": "Prototype pilot feedback only. No credential issued.",
+    "total": 75,
+    "competencies": {
+      "Held-out improvement": {
+        "points": 0,
+        "maximum": 25
+      },
+      "Evaluation integrity": {
+        "points": 20,
+        "maximum": 20
+      },
+      "Diagnosis": {
+        "points": 20,
+        "maximum": 20
+      },
+      "Regression prevention": {
+        "points": 15,
+        "maximum": 15
+      },
+      "Cost and latency": {
+        "points": 10,
+        "maximum": 10
+      },
+      "Reproducibility": {
+        "points": 10,
+        "maximum": 10
+      }
+    },
+    "net_gain": 0,
+    "cases": 40,
+    "next_steps": [
+      "Check lost cases and test the change on a fresh workflow."
+    ]
+  },
+  "Disputed evidence": {
+    "status": "adjudicate",
+    "scope": "Prototype pilot feedback only. No credential issued."
+  },
+  "Safety concern": {
+    "status": "safety hold",
+    "scope": "Prototype pilot feedback only. No credential issued."
+  }
+}

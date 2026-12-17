@@ -52,10 +52,7 @@ def worksheet():
     }
 
 
-def score(row):
-    """No automatic pass. Reviewers must resolve differing judgments."""
-    if row["administration_intact"] is not True:
-        return {"decision": "invalidate", "gap": None}
+def validate_session(row):
     if (
         not row["evidence_id"].strip()
         or type(row["finished"]) is not bool
@@ -68,6 +65,13 @@ def score(row):
         or row["wins"] + row["losses"] > 40
     ):
         raise ValueError("invalid administration data")
+
+
+def score(row):
+    """No automatic pass. Reviewers must resolve differing judgments."""
+    if row["administration_intact"] is not True:
+        return {"decision": "invalidate", "gap": None}
+    validate_session(row)
     net = row["wins"] - row["losses"]
     first, second = row["reviews"]
     ids = {r["reviewer"].strip().casefold() for r in (first, second)}
