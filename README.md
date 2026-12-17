@@ -161,6 +161,11 @@ tracks.
 | 📖 **Analysis only** | Level 7 — runs locally, but **does not train anything**, and does not prepare you for an RL engineering role |
 | 🖥️ **Optional GPU** | External runtime required for actual training. No completed run or hosted validation here. |
 
+Explore [seven assessment briefs](capstones/core-practical/pathways.md)
+and [independent grading](capstones/core-practical/administration.md).
+The studio Assessment tab shows synthetic examples of scored, disputed
+and withheld results.
+
 The [pilot preparation guide](capstones/core-practical/pilot.md) covers private forms, two-reviewer scoring and isolation checks. Human trials remain on hold. See the
 [prioritized backlog](docs/december-2026-roadmap.md) for planned labs and research.
 

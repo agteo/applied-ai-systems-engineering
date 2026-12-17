@@ -73,6 +73,13 @@ Human review is required for subjective work:
 
 Rubrics should include examples of high, medium, and low quality answers.
 
+## Independent review
+
+Use the [role briefs](../capstones/core-practical/pathways.md) to select an
+assignment. The [administrator guide](../capstones/core-practical/administration.md)
+covers separate reviewer packets, held-out results, safety holds and appeals.
+Run `python3 -m evals.practical.examples` to inspect synthetic feedback.
+
 ## Priority Order
 
 1. Automated checks for Level 1 labs.

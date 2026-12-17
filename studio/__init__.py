@@ -190,6 +190,7 @@ def catalog():
         "docs": docs,
         "resources": list(readings()),
         "paths": data("tracks/pathways.json"),
+        "assessment": data("capstones/core-practical/examples.json"),
         "gateway": data("model_improvement/gateway/reference.json"),
         "invoice": data("rl_reliability/invoice-results.json"),
         "industry": data("industry/tracker.json"),

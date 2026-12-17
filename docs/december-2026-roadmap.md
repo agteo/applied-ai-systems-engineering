@@ -63,6 +63,10 @@ They supersede the ordering below for assessment and improvement work.
   A deliberately faulty candidate triggers rollback. Hardware capacity and
   hosted provider behaviour remain untested.
 
+- Phase 8 adds [private grading and feedback](../capstones/core-practical/administration.md),
+  [role assessment briefs](../capstones/core-practical/pathways.md) and
+  four synthetic studio examples. Human validation and credentialing remain open.
+
 For every implementation PR, run the relevant focused tests, then the full
 offline suite and content checks from the repository root in a test environment.
 
@@ -125,8 +129,6 @@ source URLs and nulls for unknowns. One snapshot cannot establish growth.
   independent acceptance checks, versioned rollback and fresh task families.
 - Extend the invoice experiments to fresh policies and the full expense agent.
   Compare with the deterministic controller before budgeting a GPU run.
-- Use the assessment template for Builder (2 h), Evaluation Engineer (2 h),
-  Diagnostician (90 min), Post-Training Engineer (4 GPU-hours), Environment
-  Engineer (4 h) and RL Engineer (extended project). Pilot each duration and
-  require reproducible evidence before building shared reporting services.
+- Pilot the [role briefs](../capstones/core-practical/pathways.md) on fresh
+  tasks. Validate timing and scoring before building shared reporting services.
 - Defer broader finance workflows until a concrete use case requires them.

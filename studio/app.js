@@ -256,6 +256,30 @@ function inline(text,path){
     return external("https://github.com/agteo/applied-ai-systems-engineering/blob/main/"+key+u.hash,title);
   }).join("");
 }
+function assessment(){
+  reader("capstones/core-practical/README.md");
+  main.querySelector("h1").insertAdjacentHTML("afterend",`<section class="card">
+    ${eyebrow("Synthetic feedback")}
+    <h2>How reviewers reach a decision</h2>
+    <label>Example<select id="outcome">${Object.keys(data.assessment).map(k=>`<option>${esc(k)}</option>`).join("")}</select></label>
+    <div id="feedback" aria-live="polite"></div>
+    <a href="${docLink("capstones/core-practical/pathways.md")}">Explore role assessments ${arrow}</a>
+  </section>`);
+  function draw(){
+    const r=data.assessment[$("outcome").value];
+    const detail={
+      "provisional only":"Six wins and two losses add 20 points. Both reviewers gave partial credit for the alternative explanation and p95 evidence.",
+      "below threshold":"The reviewers awarded all 75 evidence points. Two wins and two losses leave no net improvement.",
+      "adjudicate":"Reviewers disagreed about the trace evidence. A third reviewer must resolve that item.",
+      "safety hold":"A reviewer flagged an unauthorized action. Safety review takes priority over the score."
+    };
+    $("feedback").innerHTML=`<strong>${r.total===undefined?"":r.total+"/100 · "}${esc(r.status)}</strong><p>${esc(detail[r.status])}</p>
+      ${r.competencies?Object.entries(r.competencies).map(([name,v])=>`<div class="between"><span>${esc(name)}</span><b>${v.points}/${v.maximum}</b></div><progress aria-label="${esc(name)}" value="${v.points}" max="${v.maximum}"></progress>`).join("")+list(r.next_steps):""}
+      <small>${esc(r.scope)}</small>`;
+  }
+  $("outcome").onchange=draw;
+  draw();
+}
 function reader(path,anchor){
   const text=data.docs[path];
   if(typeof text!=="string")return home();
@@ -320,7 +344,7 @@ function route(){
     (id==="map"?eyebrow("Learn"):id==="paths"?eyebrow("Explore"):id==="practice"?eyebrow("Demonstrate"):"")+
     `<a href="#${id}" ${id===current?'aria-current="page"':""}>${icon(d)}${name}</a>`).join("");
   const pages={map:home,level:level,labs:labPage,resources,paths,industry,portfolio,read:reader,
-    matrix:()=>reader("tracks/competency-matrix.md"),practice:()=>reader("capstones/core-practical/README.md")};
+    matrix:()=>reader("tracks/competency-matrix.md"),practice:assessment};
   (Object.hasOwn(pages,key)?pages[key]:home)(arg,anchor);
 }
 function matches(){

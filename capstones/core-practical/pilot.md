@@ -83,6 +83,11 @@ go/no-go decision. No participant may start on the strength of a CLI result.
 
 ## 4. Run and report
 
+For a new cohort, use the [independent packet workflow](administration.md)
+to bind approval, collect separate marks, resolve differences and prepare
+feedback. It requires blank review slots. The instructions below apply to
+earlier cohorts using manual transcription. Choose one workflow per cohort.
+
 After approval, assign pseudonyms using allocation.json. Keep development
 and final replay separate. Capture each paired result once, restricted by
 form and participant. Use the [rubric](README.md#provisional-rubric).
