@@ -17,3 +17,9 @@ jobs:
 
       - name: Check portfolio artifacts
         run: python3 scripts/check_portfolio_surface.py
+
+      - name: Check offline studio catalog and navigation data
+        run: |
+          python -m pip install 'pytest>=8,<10'
+          python -m pytest -q studio industry
+          node --check studio/app.js

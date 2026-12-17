@@ -29,6 +29,17 @@ tool calls to an evidence-backed deployment decision.
 
 ---
 
+## Learning studio
+
+From the repository root run `python3 -m studio`, then open
+[the local learning studio](http://127.0.0.1:8765/). Browse the curriculum,
+filter labs, select a career path and export an evidence writeup. The
+[studio guide](studio/README.md) covers browser storage and offline use.
+
+Explore the [eight career pathways](tracks/README.md),
+[competency matrix](tracks/competency-matrix.md) and
+[industry tracker](industry/README.md) directly in Markdown.
+
 ## ⚡ Quickstart (60 seconds)
 
 No signup, no API key, no network, no package install.
@@ -150,7 +161,7 @@ tracks.
 | 📖 **Analysis only** | Level 7 — runs locally, but **does not train anything**, and does not prepare you for an RL engineering role |
 | 🖥️ **Optional GPU** | External runtime required for actual training. No completed run or hosted validation here. |
 
-**Next priority** is isolated assessment administration and a human pilot. See the
+The [pilot preparation guide](capstones/core-practical/pilot.md) covers private forms, two-reviewer scoring and isolation checks. Human trials remain on hold. See the
 [prioritized backlog](docs/december-2026-roadmap.md) for planned labs and research.
 
 ### Offline practice sequence
