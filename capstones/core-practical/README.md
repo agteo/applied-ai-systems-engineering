@@ -76,6 +76,9 @@ only public examples for the [portfolio](../../templates/portfolio-writeup.md).
 
 ## Administrator design
 
+Use the [pilot administrator runbook](pilot.md) to prepare restricted forms,
+check readiness and record reviewer evidence. Human administration remains on hold.
+
 Reuse the [agent](../../examples/strongbench-expense-agent/),
 [benchmark](../../evals/) and [finance simulator](../../environments/strongbench_finance/)
 through an adapter. Review the practice adapter’s approval binding and retry behavior before pilot use. Seed a prompt that mishandles exceptions, stale
