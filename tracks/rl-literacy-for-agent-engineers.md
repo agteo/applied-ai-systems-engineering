@@ -82,4 +82,4 @@ and [`VALIDATION.md`](../integrations/prime-intellect/VALIDATION.md).
 
 Training infrastructure, reward validity and bounded experiments are covered in
 [Lesson 8](../levels/07-reinforcement-learning/lessons/08-training-infrastructure-and-validity.md).
-A real training run remains optional and is not supplied.
+Try the optional [CPU policy experiment](../levels/07-reinforcement-learning/labs/lab-07-invoice-policy.md) to inspect a completed tabular run.

@@ -260,9 +260,14 @@ python3 -m environments.code_repair
 python3 -m environments.runner environments.code_repair --out /tmp/code-repair-contract --tasks 12
 ```
 
-**Level 7** — RL literacy over the local simulator: rollout comparison, reward
-decomposition, and reward-hacking review. No training run happens, and hosted
-training is kept optional and explicit:
+**Level 7** — [train an invoice policy on CPU](levels/07-reinforcement-learning/labs/lab-07-invoice-policy.md)
+and replay the recorded comparison across five seeds.
+
+```bash
+python3 -m rl_reliability.invoice --check
+```
+
+The separate StrongBench analysis path compares rollouts and reviews rewards.
 
 ```bash
 python3 -m rl_reliability.strongbench
@@ -316,7 +321,7 @@ After Level 4, learners can choose one or more tracks:
 | **[Model Improvement](tracks/model-improvement.md)** | Proprietary data pipelines, SFT, LoRA, DPO, and model comparison. |
 | **Local AI Stack Ownership** | Open model selection, local serving, gateway routing, fallback, observability, eval gates, data governance, and cost control. |
 | **[Environment and Verifier Engineering](tracks/environment-verifier-engineering.md)** | Simulated workflows, deterministic checks, state verifiers, constraint scoring, sandboxes, and rewards. |
-| **[RL Literacy for Agent Engineers](tracks/rl-literacy-for-agent-engineers.md)** | Rollouts, verifier-derived rewards, hosted training adapters, reward hacking analysis, and post-training regression evaluation. Analysis only — no training run. |
+| **[RL Literacy for Agent Engineers](tracks/rl-literacy-for-agent-engineers.md)** | Rollouts, verifier-derived rewards, hosted training adapters, reward hacking analysis, and post-training regression evaluation. Includes an optional CPU policy experiment. |
 
 ---
 

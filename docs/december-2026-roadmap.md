@@ -54,7 +54,9 @@ They supersede the ordering below for assessment and improvement work.
 - Phase 5 adds a [CPU adapter experiment](../model_improvement/invoice/README.md)
   with verified ledger demonstrations, training-only retrieval, a separate
   combination challenge and a replayable decision. Full expense-agent
-  adaptation and reinforcement learning remain open.
+  adaptation remains open.
+- Phase 6 adds [CPU policy learning](../rl_reliability/README.md) and a Level 7
+  studio chart. Both learned policies fail on unseen paid conflicts.
 
 For every implementation PR, run the relevant focused tests, then the full
 offline suite and content checks from the repository root in a test environment.
@@ -116,10 +118,8 @@ source URLs and nulls for unknowns. One snapshot cannot establish growth.
 
 - Validate automated proposals beyond the fixed offline rehearsal. Require
   independent acceptance checks, versioned rollback and fresh task families.
-- Compare prompt, retrieval and small-model PEFT on identical splits. Publish
-  actual memory, cost, logs and forgetting checks. Then compare outcome and
-  process rewards with a CPU policy learner and optional capped GPU run.
-  Measure unseen success, exploit rate, stability and compute across seeds.
+- Extend the invoice experiments to fresh policies and the full expense agent.
+  Compare with the deterministic controller before budgeting a GPU run.
 - Use the assessment template for Builder (2 h), Evaluation Engineer (2 h),
   Diagnostician (90 min), Post-Training Engineer (4 GPU-hours), Environment
   Engineer (4 h) and RL Engineer (extended project). Pilot each duration and

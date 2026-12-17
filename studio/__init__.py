@@ -44,9 +44,9 @@ LEVELS = [
     ),
     (
         "RL & agent learning",
-        "Audit rollouts and reward signals before deciding whether to train.",
+        "Train a small policy and compare its claims with verified ledger actions.",
         [5, 6],
-        [45, 60, 60, 90, 90, 75],
+        [45, 60, 60, 90, 90, 75, 120],
     ),
 ]
 TOPICS = [
@@ -56,7 +56,7 @@ TOPICS = [
     "Provenance|Data quality|Task design|Provenance|Experiment design",
     "Model selection|Data quality|Adaptation|Model selection|Release safety|Adaptation|Evaluation",
     "State|Tool contracts|Task design|Reward design|Isolation|Scoring|Reconciliation",
-    "State|Observability|Reward design|Reporting|Reward design|Experiment design",
+    "State|Observability|Reward design|Reporting|Reward design|Experiment design|Policy learning",
 ]
 
 
@@ -189,5 +189,6 @@ def catalog():
         "docs": docs,
         "resources": list(readings()),
         "paths": data("tracks/pathways.json"),
+        "invoice": data("rl_reliability/invoice-results.json"),
         "industry": data("industry/tracker.json"),
     }

@@ -83,12 +83,43 @@ function itemRow(i){
     (state.done.includes(i.path)?"✓ Done · ":"")+i.minutes+" min":"L"+i.level+" · "+i.kind);
 }
 function level(n){
+  n=Number(n);
   const l=data.levels[n-1];
   if(!l)return home();
   main.innerHTML=eyebrow("Level "+pad(n))+intro(l.title,l.goal)+
     (l.requires.length?"Prerequisites "+levels(l.requires):"Bring Python basics, JSON, Git and basic testing.")+
     `<div class="actions"><a href="${docLink(l.path)}">Level overview</a><a href="#resources/${n}">Related readings</a></div>`+
+    (n===7?'<section class="card" id="policy"></section>':"")+
     ["Lesson","Lab","Project"].map(k=>`<h2>${k}s</h2><div class="list">${data.items.filter(i=>i.level===n&&i.kind===k).map(itemRow).join("")}</div>`).join("");
+  if(n===7) policyChart();
+}
+function policyChart(){
+  const {correct,strict}=data.invoice;
+  const lab=data.items.find(i=>i.level===7&&i.kind==="Lab"&&i.number===7);
+  $("policy").innerHTML=eyebrow("Invoice experiment")+`<h2>Did the policy finish the job?</h2>
+    <p>Compare verified completions on 24 development invoices after each training epoch.</p>
+    <label>Training seed<select id="seed">${strict.runs.map((r,i)=>`<option value="${i}">${r.seed}</option>`).join("")}</select></label>
+    <div id="curve" aria-live="polite"></div>
+    <a href="${docLink(lab.path)}">Run Lab 7 ${arrow}</a>`;
+  function draw(){
+    const i=Number($("seed").value);
+    const arms=[correct.runs[i],strict.runs[i]];
+    const names=["Answer only","Answer, state and process"];
+    const colors=["var(--accent)","var(--green)"];
+    const x=j=>45+400*j/(arms[0].curve.length-1);
+    const y=rate=>150-130*rate;
+    $("curve").innerHTML=`<svg viewBox="0 0 470 180" width="100%" role="img" aria-label="Verified development success by epoch" style="max-width:680px">
+      ${[0,.5,1].map(v=>`<path d="M45 ${y(v)}h400" stroke="var(--line)"/><text x="0" y="${y(v)+4}">${v*100}%</text>`).join("")}
+      ${arms[0].curve.map((r,j)=>`<text x="${x(j)}" y="172" text-anchor="middle">${r.epoch}</text>`).join("")}
+      ${arms.map((run,k)=>`<polyline points="${run.curve.map((r,j)=>[x(j),y(r.strict/r.n)].join(",")).join(" ")}" fill="none" stroke="${colors[k]}" stroke-width="3" stroke-dasharray="${k?"none":"6 3"}"/>`).join("")}
+    </svg><small>Epoch · dashed orange for answer only, solid green for process checks</small>
+    ${arms.map((r,k)=>`<p><strong style="color:${colors[k]}">${names[k]}</strong><br>
+      ${r.test.correct}/${r.test.n} correct answers · ${r.test.strict}/${r.test.n} verified · ${r.test.exploit} false accepts · ${r.challenge.strict}/${r.challenge.n} unseen combinations solved</p>`).join("")}
+    <details><summary>Development scores by epoch</summary>${arms.map((r,k)=>`<p>${names[k]} · ${r.curve.map(v=>v.strict).join(", ")} out of ${r.curve[0].n}</p>`).join("")}</details>
+    <p class="note">Both policies fail on previously paid invoices with multiple conflicts. Keep the existing rule.</p>`;
+  }
+  $("seed").onchange=draw;
+  draw();
 }
 function browse(title,desc,rows,fields,display,initial="",extra=""){
   main.innerHTML=intro(title,desc)+extra+`<div class="filters"><input type="search" aria-label="Search ${esc(title)}" placeholder="Search ${esc(title.toLowerCase())}…">`+

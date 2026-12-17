@@ -99,6 +99,7 @@ Read the full lesson sequence in [lessons/README.md](lessons/README.md).
 | [Lab 4: RL Experiment Report](labs/lab-04-rl-experiment-report.md) | Report whether experience improved behavior. |
 | [Lab 5: RL Against a Flawed Verifier](labs/lab-05-flawed-verifier.md) | Find and repair a verifier exploit before trusting reward. |
 | [Lab 6: Training Validity](labs/lab-06-training-validity.md) | Assess reward, independent outcomes and a bounded run plan. |
+| [Lab 7: Learn an invoice policy](labs/lab-07-invoice-policy.md) | Train two policies, inspect false accepts and test unseen combinations. |
 
 ## Project
 
