@@ -7,6 +7,9 @@ The separate [invoice experiment](invoice/README.md) includes a CPU trainer,
 recorded predictions and an offline audit. It uses the Level 6 synthetic
 ledger and leaves the expense-agent training contract unchanged.
 
+Run the [gateway drill](gateway/README.md) with
+`python3 -m model_improvement.gateway --check` to exercise the Track 5C plan.
+
 Build the StrongBench bundle with no API key:
 
 ```bash

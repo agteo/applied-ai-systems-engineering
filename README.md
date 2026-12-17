@@ -245,6 +245,13 @@ on verified invoice decisions. Replay the recorded results offline.
 python3 -m model_improvement.invoice.audit
 ```
 
+**Level 5C** — [operate the expense gateway](levels/05-post-training/labs/lab-08-gateway-operations.md)
+and replay six local failure and recovery scenarios with scripted workers.
+
+```bash
+python3 -m model_improvement.gateway --check
+```
+
 **Level 6** — the StrongBench Finance Operations Simulator, verifiers, rollout
 logs, and verifier-derived rewards:
 

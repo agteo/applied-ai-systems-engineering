@@ -98,6 +98,7 @@ Read the full lesson sequence in [lessons/README.md](lessons/README.md).
 | [Lab 5: Gateway Failover Drill](labs/lab-05-gateway-failover-drill.md) | Route the agent through a gateway and verify fallback behavior. |
 | [Lab 6: Distillation Experiment](labs/lab-06-distillation-experiment.md) | Audit failure-derived examples and plan a bounded comparison. |
 | [Lab 7: Invoice decision experiment](labs/lab-07-invoice.md) | Compare a frozen model, retrieval and a CPU LoRA adapter on verified trajectories. |
+| [Lab 8: Operate the expense gateway](labs/lab-08-gateway-operations.md) | Serve the agent, diagnose outages and roll back a faulty release. |
 
 ## Projects
 

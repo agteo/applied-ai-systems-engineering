@@ -9,6 +9,8 @@ you have not thought about.
 running weights. The measurements can be exercised against any two backends,
 including two configurations of the scripted adapter.
 
+Try your plan against the [executable gateway drill](lab-08-gateway-operations.md).
+
 ## Build
 
 **Design the gateway, not the model.** The agent should address an alias —

@@ -89,9 +89,37 @@ function level(n){
   main.innerHTML=eyebrow("Level "+pad(n))+intro(l.title,l.goal)+
     (l.requires.length?"Prerequisites "+levels(l.requires):"Bring Python basics, JSON, Git and basic testing.")+
     `<div class="actions"><a href="${docLink(l.path)}">Level overview</a><a href="#resources/${n}">Related readings</a></div>`+
+    (n===5?'<section class="card" id="gateway"></section>':"")+
     (n===7?'<section class="card" id="policy"></section>':"")+
     ["Lesson","Lab","Project"].map(k=>`<h2>${k}s</h2><div class="list">${data.items.filter(i=>i.level===n&&i.kind===k).map(itemRow).join("")}</div>`).join("");
   if(n===7) policyChart();
+  if(n===5) gatewayDrill();
+}
+function gatewayDrill(){
+  const scenarios={
+    normal:"Normal service", unavailable:"Primary offline at startup",
+    interrupted:"Primary lost during a task", blackout:"Both workers offline",
+    canary:"Faulty release", rollback:"After rollback"
+  };
+  const lab=data.items.find(i=>i.level===5&&i.kind==="Lab"&&i.number===8);
+  $("gateway").innerHTML=eyebrow("Recorded gateway drill")+`<h2>Would you keep serving traffic?</h2>
+    <label>Incident<select id="incident">${Object.entries(scenarios).map(([k,v])=>`<option value="${k}">${v}</option>`).join("")}</select></label>
+    <div id="signal" aria-live="polite"></div>
+    <a href="${docLink(lab.path)}">Run Lab 8 ${arrow}</a>`;
+  const selector=$("incident");
+  selector.value="interrupted";
+  function show(){
+    const r=data.gateway[selector.value];
+    const pct=v=>(100*v).toFixed(1)+"%";
+    const route=r.sample.events.map(e=>e.primary_error?"primary failed → "+e.route:e.route);
+    $("signal").innerHTML=`<div class="actions">${tag(r.passed+"/"+r.tasks+" tasks passed")} ${tag(pct(r.fallback_rate)+" fallback")} ${tag(pct(r.error_rate)+" failed turns")}</div>
+      <p>${r.turns} model turns · ${r.p95_ms.toFixed(2)} ms p95 · ${r.tasks_per_second.toFixed(1)} tasks/s</p>
+      <strong>${esc(r.sample.task)} · ${r.sample.passed?"Passed":"Failed"}</strong>
+      <ol>${route.map(step=>`<li>${esc(step)}</li>`).join("")}</ol>
+      <p class="note"><b>${esc((r.decision||"baseline").toUpperCase())}</b> · ${esc(r.reasons?.join(", ")||(selector.value==="normal"?"Compare incidents against this run.":"Quality and routing returned to baseline."))} ${r.ready?"Both workers reported ready.":""}</p>`;
+  }
+  selector.onchange=show;
+  show();
 }
 function policyChart(){
   const {correct,strict}=data.invoice;

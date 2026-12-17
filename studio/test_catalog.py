@@ -13,7 +13,7 @@ def test_complete_map_and_filters():
         assert level["path"] in c["docs"]
     assert Counter(i["kind"] for i in c["items"]) == {
         "Lesson": 52,
-        "Lab": 43,
+        "Lab": 44,
         "Project": 8,
     }
     assert len({i["path"] for i in c["items"]}) == len(c["items"])

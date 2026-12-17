@@ -9,6 +9,7 @@
 | [Lab 5: Gateway Failover Drill](lab-05-gateway-failover-drill.md) | Design the serving layer for a locally hosted model, and rehearse the failure you have not thought about. |
 | [Lab 6: Distillation Experiment](lab-06-distillation-experiment.md) | Audit failure-derived examples and plan a budgeted comparison. |
 | [Lab 7: Invoice decision experiment](lab-07-invoice.md) | Compare a frozen model, retrieval and a CPU LoRA adapter on verified trajectories. |
+| [Lab 8: Operate the expense gateway](lab-08-gateway-operations.md) | Serve the agent, diagnose outages and roll back a faulty release. |
 
 Each lab links a reference artifact and states a check you can run or a
 rubric you can apply. Write your own version first, then compare.

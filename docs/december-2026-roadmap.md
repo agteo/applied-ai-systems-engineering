@@ -58,6 +58,11 @@ They supersede the ordering below for assessment and improvement work.
 - Phase 6 adds [CPU policy learning](../rl_reliability/README.md) and a Level 7
   studio chart. Both learned policies fail on unseen paid conflicts.
 
+- Phase 7 adds [gateway operations](../model_improvement/gateway/README.md).
+  The loopback drill measures fallback, unserved turns and task regressions.
+  A deliberately faulty candidate triggers rollback. Hardware capacity and
+  hosted provider behaviour remain untested.
+
 For every implementation PR, run the relevant focused tests, then the full
 offline suite and content checks from the repository root in a test environment.
 
