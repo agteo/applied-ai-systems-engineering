@@ -2,6 +2,18 @@
 
 This folder contains simulated environments where agents can practice safely.
 
+## Invoice reconciliation and verifier QA
+
+Run `python3 -m environments.strongbench_finance.qa --workers 4 --retry-probe`
+for 60 synthetic SQLite episodes, independent checks and exploit controls.
+Use `--out` with a new directory for task and rollout JSONL, defective
+examples and a report. See [Lab 7](../levels/06-environments/labs/lab-07-reconciliation.md)
+for the workflow, pass conditions, isolation limits and optional Docker run.
+This extension uses the finance employee fixtures. It has its own persistent
+episode runner and does not alter either existing environment contract.
+
+## Reference bundles
+
 Build the Level 6 StrongBench Finance Operations Simulator:
 
 ```bash

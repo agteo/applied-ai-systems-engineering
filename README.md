@@ -180,6 +180,13 @@ Use Python 3.10+ at the repository root. Use fresh output directories.
 Finish with the [bounded improvement rehearsal](levels/04-data/labs/lab-05-intervention-selection.md)
 and verify rollback. These scripted experiments use synthetic data.
 
+### Invoice reconciliation lab
+
+Run `python3 -m environments.strongbench_finance.qa --workers 4 --retry-probe`
+to test payment recovery, detect a weak verifier and compare 60 synthetic
+workflows. [Level 6 Lab 7](levels/06-environments/labs/lab-07-reconciliation.md)
+includes optional network-disabled Docker workers.
+
 ### Capstones
 
 - **[Core Practical Capstone](capstones/core-practical/README.md)** — offline practice, no GPU.

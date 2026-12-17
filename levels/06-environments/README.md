@@ -88,15 +88,10 @@ The first simulator should include:
 - verifier results
 - audit logs
 
-Later finance operations extensions may include:
-
-- vendors
-- invoices
-- purchase orders
-- payment status
-- account codes
-- reconciliation records
-- exception queues
+The separate [reconciliation exercise](labs/lab-07-reconciliation.md)
+adds invoice and purchase order matching, vendor validation, payment status
+and a review queue. The original 120 expense cases remain unchanged.
+Account codes, partial payments and cross-currency settlement are future work.
 
 ## Module Plan
 
@@ -123,6 +118,7 @@ Read the full lesson sequence in [lessons/README.md](lessons/README.md).
 | [Lab 4: Reward Function](labs/lab-04-reward-function.md) | Score agent behavior automatically from verifier components. |
 | [Lab 5: Reset and Isolation](labs/lab-05-reset-and-isolation.md) | Test episode isolation and specify execution boundaries. |
 | [Lab 6: Verifier Validation](labs/lab-06-verifier-validation.md) | Audit labeled and adversarial cases and difficulty. |
+| [Lab 7: Invoice reconciliation](labs/lab-07-reconciliation.md) | Reconcile an invoice, repair an exploitable grader and verify isolated replay. |
 
 ## Project
 

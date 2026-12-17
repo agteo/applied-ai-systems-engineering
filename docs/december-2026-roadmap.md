@@ -16,7 +16,7 @@ from Git. Use the content checks for current counts.
 | Capstone lacked independent administration | [Core practical](../capstones/core-practical/README.md) sets provisional rules. [Lab](../templates/lab.md) and [assessment](../templates/assessment.md) templates separate practice from assessment. |
 | Stale links and missing reading context | [References](../curriculum/references.md) maps primary readings and flags credential uncertainty. No external code or datasets imported. |
 
-## Delivery plans · 16 December 2026
+## Delivery plans · 17 December 2026
 
 The original P0–P2 labels describe priority. The phases below sequence the
 engineering work across those priorities. The public exercises now run locally. See the delivery status below.
@@ -40,6 +40,17 @@ They supersede the ordering below for assessment and improvement work.
   The proposal sequence is fixed for offline rehearsal. Autonomous trials,
   live models and adoption remain outside this release.
 
+- Phase 3 includes the [local studio](../studio/README.md), eight
+  [career paths](../tracks/README.md), a competency matrix, an evidence
+  writeup generator and the first [industry snapshot](../industry/README.md).
+  The [pilot tools](../capstones/core-practical/pilot.md) prepare private
+  drafts and check prerequisites. The fixed Docker probe only exercises
+  the runtime. A candidate supervisor still needs independent validation.
+- Phase 4 adds [invoice reconciliation](../levels/06-environments/labs/lab-07-reconciliation.md).
+  The SQLite extension has six task families, reset and restart checks,
+  weak and strict graders, process workers and an optional container path.
+  The original expense and code-repair contracts remain available.
+
 For every implementation PR, run the relevant focused tests, then the full
 offline suite and content checks from the repository root in a test environment.
 
@@ -54,36 +65,21 @@ git diff --check
 
 ## P1 · priority backlog
 
-1. **Package the pilot.** Implement the candidate CLI and supervisor described
-   in the practical. Connect the existing simulator to the agent with an
-   independent event log. Demonstrate reset, retry, metering, clean export and
-   tamper detection on a public practice form. Generate two fresh forms privately.
-   Run the dry run and volunteer protocol before adopting any pass threshold.
-2. **Collect trajectory evidence.** Extend replay into instrumented application
-   runs with denied calls and collateral changes. Audit the 30 existing annotated traces and fill coverage gaps.
-   Publish at least 30 synthetic traces across all eight L3 failure classes. Include ambiguous cases. Require
-   independent labels, cited events, intervention priority and a regression test.
-3. **Extend L6.** Reuse the 120-task finance simulator. Have learners author
-   at least 50 parameterized tasks with persistent state, seeded reset, a
-   successful witness, automated checks and documented limits. Ship a separate
-   defective fixture with ambiguous and impossible tasks, shortcuts and
-   exploitable graders. Require repairs to pass good controls and reject probes.
-   Optional concurrency work measures scheduling, utilization and orphan cleanup.
-4. **Develop the research records below and extend [tracks](../tracks/README.md).**
-   Map applied and forward-deployed roles to L1–4, quality to L2–4, assurance
-   to L2–4 plus L6, model improvement to L2/4/5, environment work to L2/3/6,
-   RL to L5–7 and domain evaluation to L2 plus selected L3/6. For each include
-   entry skills, electives, portfolio, assessment, job titles, evidence and
-   hiring gaps. Test navigation with QA, backend, infrastructure, data, PM
-   and non-programming domain entrants.
-5. **Test the [Ai2 case study](../curriculum/references.md).** Publish the
+1. **Independent administration.** Author fresh private policy families,
+   isolate the untrusted candidate from the supervisor, test bypass and
+   metering controls, and obtain two independent reviews. Run the volunteer
+   protocol only after signoff. Review timed feasibility before setting a standard.
+2. **Learner and industry validation.** Collect comparable follow-up snapshots
+   and test the eight pathways with practitioners from all six backgrounds.
+   Refresh reading availability and review the evidence submitted by learners.
+3. **Test the [Ai2 case study](../curriculum/references.md).** Publish the
    miniature corpus, independent labels, negative controls and a CPU replay.
    Document which generation, training and scaling claims remain untested.
 
-### Longitudinal research contract · collection pending
+### Longitudinal research contract · first snapshot collected
 
 Keep append-only observations, including unsuccessful checks. Use ISO dates,
-source URLs and nulls for unknowns. No job counts or growth claims yet.
+source URLs and nulls for unknowns. One snapshot cannot establish growth.
 
 - **Sampling log** — weekly UTC snapshot, market (Singapore, APAC excluding
   Singapore, US), fixed employer panel, source, query, coverage failures and
@@ -113,10 +109,8 @@ source URLs and nulls for unknowns. No job counts or growth claims yet.
 
 ## P2 · conditional on pilot evidence
 
-- Add the fixed-budget L4 improvement challenge. Seed a retrieval failure
-  unaffected by a model swap. Require a held-out win, regression accounting
-  and rollback of an automatically proposed skill. Validate generated L6 tasks
-  against solvability and exploit controls before use.
+- Validate automated proposals beyond the fixed offline rehearsal. Require
+  independent acceptance checks, versioned rollback and fresh task families.
 - Compare prompt, retrieval and small-model PEFT on identical splits. Publish
   actual memory, cost, logs and forgetting checks. Then compare outcome and
   process rewards with a CPU policy learner and optional capped GPU run.
