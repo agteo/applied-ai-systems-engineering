@@ -1,0 +1,381 @@
+{
+  "jobs": [
+    {
+      "id": "openai:fde-singapore",
+      "employer": "OpenAI",
+      "title": "Forward Deployed Engineer - Singapore",
+      "market": "Singapore",
+      "location": "Singapore",
+      "type": null,
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "verified": "2026-12-16",
+      "url": "https://openai.com/careers/forward-deployed-engineer-singapore-singapore/",
+      "skills": [
+        "Customer discovery",
+        "Full-stack engineering",
+        "LLM deployment",
+        "Model feedback"
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "compensation": null,
+      "status": "open",
+      "confidence": "high",
+      "category": "Applied agent engineering",
+      "evidence": "Own customer deployments and explain model behavior to product teams. The posting calls for at least five years of relevant experience."
+    },
+    {
+      "id": "openai:fde-tokyo",
+      "employer": "OpenAI",
+      "title": "Forward Deployed Engineer - Tokyo",
+      "market": "Other APAC",
+      "location": "Tokyo, Japan",
+      "type": null,
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "verified": "2026-12-16",
+      "url": "https://openai.com/careers/forward-deployed-engineer-tokyo-tokyo-japan/",
+      "skills": [
+        "Customer discovery",
+        "Full-stack engineering",
+        "LLM deployment",
+        "Model feedback"
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "compensation": null,
+      "status": "open",
+      "confidence": "high",
+      "category": "Applied agent engineering",
+      "evidence": "Own customer deployments and explain model behavior to product teams. The posting calls for at least five years of relevant experience."
+    },
+    {
+      "id": "hp:6228405004",
+      "employer": "HP",
+      "title": "Agentic AI Systems Evaluation Engineer",
+      "market": "US",
+      "location": "Houston, TX",
+      "type": null,
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "verified": "2026-12-16",
+      "url": "https://job-boards.greenhouse.io/hp/jobs/6228405004",
+      "skills": [
+        "Benchmark design",
+        "Performance analysis",
+        "Regression testing",
+        "Python"
+      ],
+      "levels": [
+        2,
+        3,
+        5
+      ],
+      "compensation": "USD 130,700–205,200 annually plus possible bonus or equity",
+      "status": "open",
+      "confidence": "high",
+      "category": "Specialist evaluation",
+      "evidence": "Translate user needs into measurable scenarios and use telemetry to distinguish regressions from noise. The posting asks for seven or more years of related experience."
+    },
+    {
+      "id": "microsoftcorporation:4545953009",
+      "employer": "Microsoft AI",
+      "title": "Reinforcement Learning Environments",
+      "market": "US",
+      "location": "Mountain View, CA or Redmond, WA",
+      "type": null,
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "verified": "2026-12-16",
+      "url": "https://job-boards.greenhouse.io/microsoftcorporation/jobs/4545953009",
+      "skills": [
+        "Sandboxing",
+        "Environment design",
+        "Distributed systems",
+        "Evaluation"
+      ],
+      "levels": [
+        2,
+        6,
+        7
+      ],
+      "compensation": "Annual USD base, IC5 142,800–274,800 or 188,000–304,200 in the Bay Area. IC6 165,600–296,400 or 220,800–331,200 in the Bay Area.",
+      "status": "open",
+      "confidence": "high",
+      "category": "Environment engineering",
+      "evidence": "Build agent training environments and maintain their quality across orchestration and inference."
+    },
+    {
+      "id": "lindawernerassociates:5509334008",
+      "employer": "Linda Werner & Associates",
+      "title": "Content Specialist III – AI Model Evaluation",
+      "market": "US",
+      "location": "US remote",
+      "type": "Six-month contract, 40 hours per week",
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "verified": "2026-12-16",
+      "url": "https://job-boards.greenhouse.io/lindawernerassociates/jobs/5509334008",
+      "skills": [
+        "Rubric design",
+        "Fact checking",
+        "Error analysis"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "compensation": null,
+      "status": "open",
+      "confidence": "high",
+      "category": "Contract and domain work",
+      "evidence": "Score model responses, critique ambiguous rubrics and verify factual claims. The listing is from a staffing agency."
+    },
+    {
+      "id": "anthropic:4613592008",
+      "employer": "Anthropic",
+      "title": "Research Engineer, Production Model Post-Training",
+      "market": "US",
+      "location": "San Francisco, CA, New York City, NY or Seattle, WA",
+      "type": null,
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "verified": "2026-12-16",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4613592008",
+      "skills": [
+        "Fine-tuning",
+        "Evaluation",
+        "RLHF",
+        "Python"
+      ],
+      "levels": [
+        2,
+        4,
+        5,
+        7
+      ],
+      "compensation": "USD 350,000–500,000 annual salary",
+      "status": "open",
+      "confidence": "high",
+      "category": "Post-training and RL research",
+      "evidence": "Optimize alignment methods and build reliable training and evaluation pipelines."
+    },
+    {
+      "id": "anthropic:5438030008",
+      "employer": "Anthropic",
+      "title": "Research Engineer / Performance Engineer, RL Distributed Systems",
+      "market": "US",
+      "location": "San Francisco, CA, New York City, NY or Seattle, WA",
+      "type": null,
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "verified": "2026-12-16",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438030008",
+      "skills": [
+        "Distributed systems",
+        "Scheduling",
+        "Sandboxing",
+        "Failure recovery"
+      ],
+      "levels": [
+        3,
+        6,
+        7
+      ],
+      "compensation": "USD 500,000–850,000 annual salary",
+      "status": "open",
+      "confidence": "high",
+      "category": "Training and rollout infrastructure",
+      "evidence": "Operate systems for sampling, training and running environments while preserving correctness under failure."
+    },
+    {
+      "id": "okx:8184389003",
+      "employer": "OKX",
+      "title": "Director, Model Risk — AI & Fraud",
+      "market": "US",
+      "location": "San Jose, CA",
+      "type": null,
+      "posted": null,
+      "first_seen": "2026-12-16",
+      "verified": "2026-12-16",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8184389003",
+      "skills": [
+        "Independent validation",
+        "Risk governance",
+        "Model monitoring",
+        "Evaluation"
+      ],
+      "levels": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "compensation": "$200,000–300,000 salary range, pay period unspecified",
+      "status": "open",
+      "confidence": "high",
+      "category": "Independent assurance",
+      "evidence": "Provide second-line oversight of fraud models and assess agent reliability and human oversight. This is a senior risk leadership post."
+    }
+  ],
+  "education": [
+    {
+      "id": "cs329z-2026",
+      "provider": "Stanford",
+      "title": "CS329Z · Engineering AI Agents",
+      "audience": "University students building agent systems",
+      "coverage": [
+        "Retrieval",
+        "Tool use",
+        "Evaluation",
+        "Data curation"
+      ],
+      "levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "duration": "Fall 2026 quarter",
+      "price": null,
+      "assessment": "Two applied homework assignments and a quarter-long project",
+      "dependency": "DSPy and LangGraph appear in teaching examples.",
+      "outcomes": null,
+      "verified": "2026-12-16",
+      "url": "https://cs329z.stanford.edu/"
+    },
+    {
+      "id": "parlance-2027-01",
+      "provider": "Maven / Parlance Labs",
+      "title": "AI Evals For Engineers & PMs",
+      "audience": "Engineers and product managers",
+      "coverage": [
+        "Error analysis",
+        "Evaluator calibration",
+        "Regression testing"
+      ],
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "duration": "30 Jan – 27 Mar 2027 cohort",
+      "price": "USD 4,500",
+      "assessment": "Six optional homework assignments with worked solutions",
+      "dependency": null,
+      "outcomes": "On the observation date Maven displayed 26 enrollments in the preceding week. This provider claim gives no completion or employment rate.",
+      "verified": "2026-12-16",
+      "url": "https://maven.com/parlance-labs/evals"
+    },
+    {
+      "id": "maven-eb33bf",
+      "provider": "Maven",
+      "title": "Build Your First Simulation Environment for Evals & RL",
+      "audience": "Agent developers and evaluators",
+      "coverage": [
+        "Simulation",
+        "State verification",
+        "Synthetic users"
+      ],
+      "levels": [
+        2,
+        6
+      ],
+      "duration": "60 minutes, 16 Oct 2026",
+      "price": "Free",
+      "assessment": null,
+      "dependency": "The demonstration uses Harbor.",
+      "outcomes": null,
+      "verified": "2026-12-16",
+      "url": "https://maven.com/p/eb33bf"
+    },
+    {
+      "id": "vizuara-rl-bundle",
+      "provider": "Vizuara",
+      "title": "RL in Production · Phase 1 + Phase 2",
+      "audience": "Learners progressing from RL foundations to production systems",
+      "coverage": [
+        "PPO",
+        "RLHF",
+        "GRPO",
+        "Training infrastructure"
+      ],
+      "levels": [
+        5,
+        6,
+        7
+      ],
+      "duration": null,
+      "price": "INR 100,000 displayed bundle price",
+      "assessment": "Six production projects described. Independent grading unverified.",
+      "dependency": null,
+      "outcomes": null,
+      "verified": "2026-12-16",
+      "url": "https://vizuara.ai/course-bundle/rl-in-production-phase-1-phase-2"
+    }
+  ],
+  "samples": [
+    {
+      "date": "2026-12-16",
+      "market": "Singapore",
+      "protocol": "panel-v1",
+      "panel": [
+        "OpenAI"
+      ],
+      "query": "Recheck each listed requisition on its employer or staffing site",
+      "ids": [
+        "openai:fde-singapore"
+      ],
+      "failures": []
+    },
+    {
+      "date": "2026-12-16",
+      "market": "Other APAC",
+      "protocol": "panel-v1",
+      "panel": [
+        "OpenAI"
+      ],
+      "query": "Recheck each listed requisition on its employer or staffing site",
+      "ids": [
+        "openai:fde-tokyo"
+      ],
+      "failures": []
+    },
+    {
+      "date": "2026-12-16",
+      "market": "US",
+      "protocol": "panel-v1",
+      "panel": [
+        "Anthropic",
+        "HP",
+        "Linda Werner & Associates",
+        "Microsoft AI",
+        "OKX"
+      ],
+      "query": "Recheck each listed requisition on its employer or staffing site",
+      "ids": [
+        "hp:6228405004",
+        "microsoftcorporation:4545953009",
+        "lindawernerassociates:5509334008",
+        "anthropic:4613592008",
+        "anthropic:5438030008",
+        "okx:8184389003"
+      ],
+      "failures": [
+        {
+          "url": "https://openai.com/careers/agent-post-training-frontier-evals-and-environments-research-san-francisco/",
+          "reason": "Redirected to general search. Discovery lead excluded from the fixed panel."
+        }
+      ]
+    }
+  ]
+}

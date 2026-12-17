@@ -1,0 +1,138 @@
+[
+  {
+    "id": "applied",
+    "title": "Applied Agent Engineer",
+    "summary": "Build a tool-using workflow, trace its decisions and prove a change is safe to release.",
+    "entry": "Read Python and JSON, call an API and write a failing test. Start with the L1 expense agent if tool schemas are new.",
+    "levels": [1, 2, 3, 4],
+    "optional": [5, 6],
+    "projects": [
+      "Add a receipt lookup with an employee boundary. Replay a denied call and prove the ledger stayed unchanged.",
+      "Repair one failure in the public practical. Export paired results, a residual risk and an explicit rollback trigger."
+    ],
+    "assessment": "Applied Agent Engineer · public three-hour practice form",
+    "roles": ["Applied AI Engineer", "Agent Engineer"],
+    "skills": ["Tool authorization", "Trace diagnosis", "Paired evaluation", "Release decisions"],
+    "gaps": "Gain experience operating live services, responding to incidents and managing provider cost and latency under load.",
+    "transitions": ["Backend engineering", "Software QA", "Infrastructure engineering"]
+  },
+  {
+    "id": "quality",
+    "title": "Agent Quality Engineer",
+    "summary": "Own the test suite and release checks that catch regressions as an agent evolves.",
+    "entry": "Write regression tests, read a trace and explain a false positive. Review the L1 tool contract before grading calls.",
+    "levels": [2, 3, 4],
+    "optional": [6],
+    "projects": [
+      "Reproduce a grader ranking reversal. Report false accepts and false rejects separately for each agent version.",
+      "Add a protected approval case to CI. Show how an unchanged aggregate score can hide the lost case."
+    ],
+    "assessment": "Evaluation Engineer · proposed two-hour assessment. Practise with the public release report.",
+    "roles": ["AI Evaluation Engineer", "AI Quality Engineer"],
+    "skills": ["Test design", "Grader calibration", "Regression detection", "Production monitoring"],
+    "gaps": "Demonstrate ownership of production sampling, alert tuning and incident triage with changing user traffic.",
+    "transitions": ["Software QA", "Data engineering", "Product management"]
+  },
+  {
+    "id": "assurance",
+    "title": "Independent Agent Assurance Engineer",
+    "summary": "Examine another team's claims and decide whether the evidence supports the proposed use.",
+    "entry": "Read process rules, identify control owners and explain what an audit record can establish. Learn trace review before assessing a release.",
+    "levels": [2, 3, 4],
+    "optional": [6],
+    "projects": [
+      "Audit a peer's quote workflow using the approval policy and an independently written test. Reconcile tool attempts with ledger snapshots.",
+      "Withhold one state snapshot. Record what becomes unknown, the decision this blocks and the evidence needed to reopen it."
+    ],
+    "assessment": "Applied Agent Engineer · use the public safety rubric for practice. Independent assurance review is a proposed extension.",
+    "roles": ["AI Assurance Engineer", "AI Validation Specialist"],
+    "skills": ["Independent verification", "Evidence review", "Risk assessment", "Control testing"],
+    "gaps": "Learn the applicable sector rules and work under qualified supervision on real audits, independence requirements and escalation procedures.",
+    "transitions": ["Software QA", "Domain expertise", "Infrastructure engineering"]
+  },
+  {
+    "id": "forward-deployed",
+    "title": "Forward-Deployed Agent Engineer",
+    "summary": "Turn a customer's operating procedure into an integration with measurable acceptance criteria.",
+    "entry": "Map a business process, interview a workflow owner and debug an API request. Pair with a backend engineer while learning Python.",
+    "levels": [1, 2, 3, 4],
+    "optional": [5],
+    "projects": [
+      "Translate a fictional travel team's exception policy into dated cases, a tool schema and a human handoff rule.",
+      "Present a restricted rollout plan with before-and-after task completion, cost per attempt, an escalation owner and a stop condition."
+    ],
+    "assessment": "Applied Agent Engineer · public practice form plus a proposed customer walkthrough",
+    "roles": ["Forward Deployed Engineer", "AI Solutions Engineer"],
+    "skills": ["Workflow discovery", "API integration", "Acceptance testing", "Stakeholder communication"],
+    "gaps": "Practise customer discovery, identity integration, change management and incident communication on supervised deployments.",
+    "transitions": ["Backend engineering", "Product management", "Domain expertise"]
+  },
+  {
+    "id": "model-improvement",
+    "title": "Model Improvement Engineer",
+    "summary": "Decide whether to train, construct traceable datasets and evaluate model adaptations against simpler fixes.",
+    "entry": "Understand Python data pipelines and evaluation splits. Add PyTorch, tokenization and memory planning before an actual training run.",
+    "levels": [2, 4, 5],
+    "optional": [6, 7],
+    "projects": [
+      "Turn selected failure traces into corrected examples. Publish a dataset card, deduplication checks and a rejection log.",
+      "Compare prompt and retrieval improvements on the same cases. Add a trained adapter only when you can provide its configuration, costs and checkpoint."
+    ],
+    "assessment": "Post-Training Engineer · proposed four GPU-hour budget. The advanced capstone supplies a project brief.",
+    "roles": ["Post-Training Engineer", "Applied Machine Learning Engineer"],
+    "skills": ["Dataset provenance", "Leakage detection", "Training decisions", "Generalization testing"],
+    "gaps": "Complete a real training run and demonstrate checkpoint selection, memory debugging, forgetting checks and serving trade-offs.",
+    "transitions": ["Data engineering", "Backend engineering"]
+  },
+  {
+    "id": "environment",
+    "title": "Environment and Verifier Engineer",
+    "summary": "Build resettable simulations and check whether reward signals distinguish legitimate success from shortcuts.",
+    "entry": "Model API state transitions, write fixtures and reason about concurrent workers. Use L2 and L3 to diagnose verifier errors.",
+    "levels": [2, 3, 6],
+    "optional": [5, 7],
+    "projects": [
+      "Add a seeded task family to the finance simulator. Supply a valid solution, an impossible case and a repeatable reset test.",
+      "Create a wrong-state rollout with the right total. Repair the verifier and rerun legitimate and adversarial controls."
+    ],
+    "assessment": "Environment Engineer · proposed four-hour assessment. Practise with L6 verifier validation.",
+    "roles": ["RL Environment Engineer", "Simulation Engineer"],
+    "skills": ["State modeling", "Task generation", "Verifier testing", "Episode isolation"],
+    "gaps": "Demonstrate enforced process isolation, scheduling, resource accounting and cleanup on concurrent infrastructure.",
+    "transitions": ["Infrastructure engineering", "Backend engineering", "Software QA"]
+  },
+  {
+    "id": "rl",
+    "title": "Agent Learning / RL Engineer",
+    "summary": "Connect model training, environment quality and reward validity to independently measured learning.",
+    "entry": "Complete the common foundation. Bring probability, optimization and PyTorch experience before L5 training and L6 environment work.",
+    "levels": [5, 6, 7],
+    "optional": [],
+    "projects": [
+      "Rescore the same rollouts with outcome-only and process-aware rewards. Identify a shortcut and report independent task success.",
+      "Design a capped training experiment with matched seeds, checkpoint evaluation and instability stops. Separate planned measurements from recorded runs."
+    ],
+    "assessment": "RL Engineer · proposed extended project. Current L7 work assesses rollout analysis only.",
+    "roles": ["Reinforcement Learning Engineer", "Post-Training Research Engineer"],
+    "skills": ["Credit assignment", "Reward validation", "Rollout analysis", "Experiment design"],
+    "gaps": "Run and debug actual optimization, reproduce gains across seeds and demonstrate GPU utilization and distributed training skills.",
+    "transitions": ["Data engineering", "Infrastructure engineering"]
+  },
+  {
+    "id": "domain",
+    "title": "Domain Expert to Evaluator",
+    "summary": "Turn professional judgment into realistic tasks, explicit scoring rules and examples that resolve disagreement.",
+    "entry": "Bring a workflow you know well and explain one exception. Start in a document or spreadsheet. No coding, model training or GPU is required.",
+    "levels": [2],
+    "optional": [3, 6],
+    "projects": [
+      "Write ten synthetic case pairs that differ by one material fact. Specify the expected decision, policy evidence and when to escalate.",
+      "Have two reviewers label the 20 cases independently. Publish anonymized disagreements, the revised rubric and one unresolved ambiguity."
+    ],
+    "assessment": "Evaluation Engineer · proposed rubric exercise with an engineering partner. No standalone credential is available.",
+    "roles": ["Domain Evaluator", "AI Task Author"],
+    "skills": ["Task validity", "Rubric writing", "Independent labeling", "Adjudication"],
+    "gaps": "Practise representative sampling, permission-aware data handling and agreement review with domain peers. Add scripting if the role includes automation.",
+    "transitions": ["Domain expertise", "Product management", "Software QA"]
+  }
+]

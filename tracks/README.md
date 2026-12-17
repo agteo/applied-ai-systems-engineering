@@ -1,30 +1,45 @@
-# Specialization Tracks
+# Career pathways
 
-Levels 1-4 are the common core. After that, learners can specialize without treating Level 7 as the only valid endpoint.
+Start with a decision you want to be trusted to make. Use the table to find a
+route, then follow the [competency matrix](competency-matrix.md) to a concrete
+assignment and its review criteria. Each route has two portfolio projects,
+entry requirements and remaining gaps in the [pathway catalog](pathways.json).
 
-```text
-Common Core
-  L1 Agent & Harness Engineering
-  L2 Evaluation
-  L3 Production Eval Operations and Failure Analysis
-  L4 Agent Improvement Systems
+L1–4 form the common engineering foundation. Experienced learners can demonstrate
+an equivalent skill with prior work. The focus column identifies the modules
+that carry the most weight for each route. L5–7 are specializations. Domain
+reviewers can begin directly with the [no-code exercise](competency-matrix.md#first-review-without-code).
 
-Specializations
-  Agent Quality Engineering
-  Model Improvement
-  Environment and Verifier Engineering
-  RL Literacy for Agent Engineers
-```
+| Route | Focus | Decision to demonstrate | Further practice |
+| --- | --- | --- | --- |
+| Applied Agent Engineer | L1–4 | Is a targeted fix safe to release? | L5 model selection or L6 application state |
+| [Agent Quality Engineer](agent-quality-engineering.md) | L2–4 | Would a hidden regression stop this release? | L6 verifier validation |
+| Independent Agent Assurance Engineer | L2–4 | Can a second team reproduce the safety claim? | L6 isolation and state verification |
+| Forward-Deployed Agent Engineer | L1–4 | Which customer workflow is ready for a limited rollout? | L5 cost and serving choices |
+| [Model Improvement Engineer](model-improvement.md) | L2, L4, L5 | Would an adapted model justify its additional cost? | L6 environments or L7 reward analysis |
+| [Environment and Verifier Engineer](environment-verifier-engineering.md) | L2, L3, L6 | Can an invalid policy earn the same reward as a valid one? | L5 decision models or L7 rollout analysis |
+| [Agent Learning / RL Engineer](rl-literacy-for-agent-engineers.md) | L5–7 | Did the policy improve under independent evaluation? | Optional externally funded training project |
+| Domain Expert to Evaluator | L2 | Would two specialists agree on what counts as success? | Selected L3 diagnosis and L6 task review |
 
-The tracks are career architectures, not separate disconnected courses. They all reuse the same artifacts: traces, eval datasets, failure reports, curated data, simulator tasks, verifiers, and benchmark reports.
+## Where to start from your current role
 
-Each track should produce a portfolio writeup using
-[`templates/portfolio-writeup.md`](../templates/portfolio-writeup.md). Filled
-examples live in [`examples/portfolio/`](../examples/portfolio/).
+| Background | Reuse this strength | First stretch assignment |
+| --- | --- | --- |
+| Software QA | Boundary cases and reproducible defects | [Break a grader](../levels/02-evaluate/labs/lab-06-paired-process-evaluation.md) and quantify false accepts and false rejects. |
+| Backend engineering | Typed interfaces and retry handling | [Compare adapters](../levels/01-build/labs/lab-06-harness-portability.md) and demonstrate that authorization survives a model change. |
+| Infrastructure engineering | Service health, quotas and cleanup | [Test episode isolation](../levels/06-environments/labs/lab-05-reset-and-isolation.md) and document what the simulator actually enforces. |
+| Data engineering | Lineage, joins and quality checks | [Construct examples from traces](../levels/04-data/labs/lab-01-trace-to-dataset.md) and identify leakage across policy families. |
+| Product management | Acceptance criteria and user research | [Define representative cases](../levels/02-evaluate/labs/lab-01-eval-task-schema.md) and agree on a costly failure with a workflow owner. |
+| Domain expertise | Exceptions and professional judgment | [Double-label a case set](competency-matrix.md#first-review-without-code) and record where the rule needs clarification. |
 
-| Track | Primary Outcome |
-| --- | --- |
-| [Agent Quality Engineering](agent-quality-engineering.md) | Operate evals, observability, regression checks, and release gates for production agents. |
-| [Model Improvement](model-improvement.md) | Decide when and how to improve models with curated data, SFT, LoRA, DPO, or better system design. |
-| [Environment and Verifier Engineering](environment-verifier-engineering.md) | Build simulated workflows and hard success checks that can power evals and rewards. |
-| [RL Literacy for Agent Engineers](rl-literacy-for-agent-engineers.md) | Turn verifier-derived rewards into rollout analysis. Analysis only; no training run, and it does not prepare you for an RL engineering role. |
+## Evidence for a reviewer
+
+Use the [portfolio template](../templates/portfolio-writeup.md) and compare
+with [worked examples](../examples/portfolio/). Add one original case, the
+evidence behind your decision and a limitation that would change it. Keep
+sensitive records and private assessment material out of the portfolio.
+
+The [expense practical](../capstones/core-practical/README.md) is public
+practice. Other role assessments listed in the catalog are proposals. Job
+titles are examples for searching. Titles, responsibilities and entry standards
+vary by employer. Completing a pathway confers no certification or job guarantee.
