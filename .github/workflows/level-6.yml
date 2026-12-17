@@ -24,6 +24,9 @@ jobs:
       - name: Run environment tests
         run: python -m pytest environments/tests
 
+      - name: Verify persistent invoice episodes and negative controls
+        run: python3 -m environments.strongbench_finance.qa --workers 2 --retry-probe
+
       - name: Build StrongBench finance environment bundle
         run: python3 -m environments.strongbench_finance
 
