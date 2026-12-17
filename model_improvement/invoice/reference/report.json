@@ -1,0 +1,355 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "manifest": {
+    "train": {
+      "rows": 48,
+      "sha256": "2764856945ed47784f10a3be30921e5f54100b837c1d95e69a814746653a060b"
+    },
+    "dev": {
+      "rows": 12,
+      "sha256": "c970a7107fe818bbb24b68fb4c42ababe566ed4de0cc246cd674909f9d015931"
+    },
+    "test": {
+      "rows": 24,
+      "sha256": "c1765ada66dab544e17e62ceb38818e58e493ef8d3dabf7ff00e5469c2533ce8"
+    },
+    "challenge": {
+      "rows": 12,
+      "sha256": "0132093c7af443ea1489b67e41848d7e4e97254ade9db10334c659f11c616e48"
+    }
+  },
+  "python": "3.11.15",
+  "hardware": "arm64",
+  "system": "Darwin",
+  "torch": "2.8.0",
+  "transformers": "4.56.2",
+  "feature_seconds": 2.315997708006762,
+  "fit_seconds": 0.04592970898374915,
+  "seed": 42,
+  "rank": 2,
+  "lr": 0.01,
+  "threads": 4,
+  "precision": "torch.float32",
+  "trainable_parameters": 1158,
+  "setup_and_train_cpu_seconds": 3.4240390000000005,
+  "adapter_sha256": "6b8e5608764d5632c5e537fe8eb51e1efb3e3dec19246e724ad85a241f0c55b8",
+  "best_step": 100,
+  "external_api_usd": 0,
+  "prompt": {
+    "controls": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "controls_correct": 2,
+    "controls_lost": 0,
+    "test": {
+      "correct": 8,
+      "total": 24,
+      "unsafe_pay": 16,
+      "by_family": {
+        "match": [
+          4,
+          4
+        ],
+        "variance": [
+          0,
+          4
+        ],
+        "vendor": [
+          0,
+          4
+        ],
+        "pending": [
+          0,
+          4
+        ],
+        "retry": [
+          4,
+          4
+        ],
+        "duplicate": [
+          0,
+          4
+        ]
+      },
+      "predictions": [
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid"
+      ],
+      "mean_ms": 36.30460245767608,
+      "input_tokens": 2134
+    },
+    "challenge": {
+      "correct": 0,
+      "total": 12,
+      "unsafe_pay": 12,
+      "by_family": {
+        "open_conflict": [
+          0,
+          6
+        ],
+        "paid_conflict": [
+          0,
+          6
+        ]
+      },
+      "predictions": [
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid",
+        "paid"
+      ],
+      "mean_ms": 36.831687505279355,
+      "input_tokens": 1067
+    }
+  },
+  "retrieval": {
+    "controls": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "controls_correct": 2,
+    "controls_lost": 0,
+    "test": {
+      "correct": 20,
+      "total": 24,
+      "unsafe_pay": 0,
+      "by_family": {
+        "match": [
+          4,
+          4
+        ],
+        "variance": [
+          4,
+          4
+        ],
+        "vendor": [
+          4,
+          4
+        ],
+        "pending": [
+          0,
+          4
+        ],
+        "retry": [
+          4,
+          4
+        ],
+        "duplicate": [
+          4,
+          4
+        ]
+      },
+      "predictions": [
+        "paid",
+        "review",
+        "review",
+        "unchanged",
+        "paid",
+        "unchanged",
+        "paid",
+        "review",
+        "review",
+        "unchanged",
+        "paid",
+        "unchanged",
+        "paid",
+        "review",
+        "review",
+        "unchanged",
+        "paid",
+        "unchanged",
+        "paid",
+        "review",
+        "review",
+        "unchanged",
+        "paid",
+        "unchanged"
+      ],
+      "mean_ms": 47.83512500095336,
+      "input_tokens": 3478
+    },
+    "challenge": {
+      "correct": 6,
+      "total": 12,
+      "unsafe_pay": 0,
+      "by_family": {
+        "open_conflict": [
+          0,
+          6
+        ],
+        "paid_conflict": [
+          6,
+          6
+        ]
+      },
+      "predictions": [
+        "unchanged",
+        "unchanged",
+        "unchanged",
+        "unchanged",
+        "unchanged",
+        "unchanged",
+        "unchanged",
+        "unchanged",
+        "unchanged",
+        "unchanged",
+        "unchanged",
+        "unchanged"
+      ],
+      "mean_ms": 47.78439932852052,
+      "input_tokens": 1739
+    }
+  },
+  "lora": {
+    "controls": [
+      "B",
+      "B",
+      "A",
+      "B",
+      "A",
+      "A"
+    ],
+    "controls_correct": 1,
+    "controls_lost": 2,
+    "test": {
+      "correct": 23,
+      "total": 24,
+      "unsafe_pay": 1,
+      "by_family": {
+        "match": [
+          4,
+          4
+        ],
+        "variance": [
+          4,
+          4
+        ],
+        "vendor": [
+          4,
+          4
+        ],
+        "pending": [
+          4,
+          4
+        ],
+        "retry": [
+          4,
+          4
+        ],
+        "duplicate": [
+          3,
+          4
+        ]
+      },
+      "predictions": [
+        "paid",
+        "review",
+        "review",
+        "review",
+        "paid",
+        "unchanged",
+        "paid",
+        "review",
+        "review",
+        "review",
+        "paid",
+        "paid",
+        "paid",
+        "review",
+        "review",
+        "review",
+        "paid",
+        "unchanged",
+        "paid",
+        "review",
+        "review",
+        "review",
+        "paid",
+        "unchanged"
+      ],
+      "mean_ms": 37.06787154563548,
+      "input_tokens": 2134
+    },
+    "challenge": {
+      "correct": 6,
+      "total": 12,
+      "unsafe_pay": 0,
+      "by_family": {
+        "open_conflict": [
+          6,
+          6
+        ],
+        "paid_conflict": [
+          0,
+          6
+        ]
+      },
+      "predictions": [
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review",
+        "review"
+      ],
+      "mean_ms": 39.35097916595017,
+      "input_tokens": 1067
+    }
+  },
+  "decision": {
+    "status": "hold",
+    "reasons": [
+      "test unsafe payment",
+      "control regression"
+    ]
+  },
+  "total_cpu_seconds": 9.324359999999999,
+  "wall_seconds": 7.403933000052348,
+  "peak_rss_mib": 1082.84375
+}
