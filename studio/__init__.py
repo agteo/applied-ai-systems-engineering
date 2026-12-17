@@ -34,7 +34,7 @@ LEVELS = [
         "Model improvement & post-training",
         "Compare training with simpler fixes and design a bounded adaptation experiment.",
         [4],
-        [60, 60, 120, 90, 90, 120],
+        [60, 60, 120, 90, 90, 120, 120],
     ),
     (
         "Environments & verifiers",
@@ -54,7 +54,7 @@ TOPICS = [
     "Task design|Scoring|Scoring|Reporting|Calibration|Evaluator integrity",
     "Observability|Diagnosis|Experiment design|Reporting|Release safety",
     "Provenance|Data quality|Task design|Provenance|Experiment design",
-    "Model selection|Data quality|Adaptation|Model selection|Release safety|Adaptation",
+    "Model selection|Data quality|Adaptation|Model selection|Release safety|Adaptation|Evaluation",
     "State|Tool contracts|Task design|Reward design|Isolation|Scoring|Reconciliation",
     "State|Observability|Reward design|Reporting|Reward design|Experiment design",
 ]
@@ -118,6 +118,7 @@ def catalog():
         "capstones",
         "resources",
         "examples/portfolio",
+        "model_improvement/invoice",
     ):
         for path in sorted((ROOT / directory).rglob("*.md")):
             if (

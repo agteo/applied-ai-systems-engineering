@@ -51,6 +51,11 @@ They supersede the ordering below for assessment and improvement work.
   weak and strict graders, process workers and an optional container path.
   The original expense and code-repair contracts remain available.
 
+- Phase 5 adds a [CPU adapter experiment](../model_improvement/invoice/README.md)
+  with verified ledger demonstrations, training-only retrieval, a separate
+  combination challenge and a replayable decision. Full expense-agent
+  adaptation and reinforcement learning remain open.
+
 For every implementation PR, run the relevant focused tests, then the full
 offline suite and content checks from the repository root in a test environment.
 

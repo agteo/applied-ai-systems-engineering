@@ -97,6 +97,7 @@ Read the full lesson sequence in [lessons/README.md](lessons/README.md).
 | [Lab 4: Model Comparison](labs/lab-04-model-comparison.md) | Compare systems on the Level 2 benchmark. |
 | [Lab 5: Gateway Failover Drill](labs/lab-05-gateway-failover-drill.md) | Route the agent through a gateway and verify fallback behavior. |
 | [Lab 6: Distillation Experiment](labs/lab-06-distillation-experiment.md) | Audit failure-derived examples and plan a bounded comparison. |
+| [Lab 7: Invoice decision experiment](labs/lab-07-invoice.md) | Compare a frozen model, retrieval and a CPU LoRA adapter on verified trajectories. |
 
 ## Projects
 

@@ -238,6 +238,13 @@ python3 -m model_improvement.strongbench
 python3 -m model_improvement.strongbench.train_lora --dry-run
 ```
 
+**Level 5 CPU experiment** — [compare prompt, retrieval and a trained adapter](levels/05-post-training/labs/lab-07-invoice.md)
+on verified invoice decisions. Replay the recorded results offline.
+
+```bash
+python3 -m model_improvement.invoice.audit
+```
+
 **Level 6** — the StrongBench Finance Operations Simulator, verifiers, rollout
 logs, and verifier-derived rewards:
 

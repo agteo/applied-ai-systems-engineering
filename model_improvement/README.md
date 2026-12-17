@@ -3,6 +3,10 @@
 This folder contains the executable Level 5A model-improvement decision
 workflow and Track 5B/5C preparation artifacts.
 
+The separate [invoice experiment](invoice/README.md) includes a CPU trainer,
+recorded predictions and an offline audit. It uses the Level 6 synthetic
+ledger and leaves the expense-agent training contract unchanged.
+
 Build the StrongBench bundle with no API key:
 
 ```bash

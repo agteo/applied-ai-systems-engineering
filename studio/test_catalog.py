@@ -13,7 +13,7 @@ def test_complete_map_and_filters():
         assert level["path"] in c["docs"]
     assert Counter(i["kind"] for i in c["items"]) == {
         "Lesson": 52,
-        "Lab": 41,
+        "Lab": 42,
         "Project": 8,
     }
     assert len({i["path"] for i in c["items"]}) == len(c["items"])
@@ -37,5 +37,6 @@ def test_catalog_is_public_material_only():
     assert set(routes) == {"/", "/app.js", "/style.css", "/catalog.json"}
     data = json.loads(routes["/catalog.json"][1])
     assert all(path.endswith(".md") for path in data["docs"])
+    assert "model_improvement/invoice/README.md" in data["docs"]
     assert "tracks/competency-matrix.md" in data["docs"]
     assert data["industry"]["education"] and data["industry"]["jobs"]
