@@ -10,12 +10,11 @@ Level 7 asks: can experience improve behavior, and how would we know?
 
 ## Scope
 
-Level 7 is a literacy track. It has an executable local analysis path over the
-StrongBench Finance Operations Simulator, and it does **not** train anything. Running
-RL training is an optional advanced implementation path, not a completion
-requirement, and this level does not prepare a learner for an RL engineering
-role. A full RL training environment and reference run are pending; learners may
-analyze an authorized external case study or provide their own runtime using the
+Level 7 teaches learners to evaluate claims about policy improvement.
+The core project analyzes StrongBench rollouts. In optional
+[Lab 7](labs/lab-07-invoice-policy.md), train two tabular policies on a CPU
+and compare their performance on unseen invoice combinations. For larger
+training runs, use the
 [instructions and reproducibility requirements](../../rl_reliability/strongbench/optional-training-run-plan.md).
 See [tracks/rl-literacy-for-agent-engineers.md](../../tracks/rl-literacy-for-agent-engineers.md).
 

@@ -35,6 +35,9 @@ From the repository root run `python3 -m studio`, then open
 [the local learning studio](http://127.0.0.1:8765/). Browse the curriculum,
 filter labs, select a career path and export an evidence writeup. The
 [studio guide](studio/README.md) covers browser storage and offline use.
+Choose a path to resume its next lab from the map. Use the
+[lab reference index](curriculum/lab-references.md) to compare your results
+and the [release guide](docs/launch-readiness.md) to check a checkout.
 
 Explore the [eight career pathways](tracks/README.md),
 [competency matrix](tracks/competency-matrix.md) and
@@ -157,9 +160,9 @@ tracks.
 
 | Status | Scope |
 | --- | --- |
-| ✅ **Executable** | L1–4 reference pipelines, L5 decision and data preparation, L6 simulation and the replay lab |
-| 📖 **Analysis only** | Level 7 — runs locally, but **does not train anything**, and does not prepare you for an RL engineering role |
-| 🖥️ **Optional GPU** | External runtime required for actual training. No completed run or hosted validation here. |
+| ✅ **Executable** | L1–4 pipelines, L5 decision tools and local gateway, L6 simulation, L7 rollout analysis and tabular policy training |
+| **Optional CPU experiment** | The [invoice adapter](model_improvement/invoice/README.md) requires a model download and training packages. The recorded results replay offline. |
+| **External compute** | Full expense-agent fine-tuning and hosted RL require separate runs and evidence. |
 
 Explore [seven assessment briefs](capstones/core-practical/pathways.md)
 and [independent grading](capstones/core-practical/administration.md).

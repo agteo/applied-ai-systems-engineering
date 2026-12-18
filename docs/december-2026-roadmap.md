@@ -67,6 +67,10 @@ They supersede the ordering below for assessment and improvement work.
   [role assessment briefs](../capstones/core-practical/pathways.md) and
   four synthetic studio examples. Human validation and credentialing remain open.
 
+- Phase 9 adds [self-study release checks](launch-readiness.md), guided
+  practice sequences and a [cross-level reference index](../curriculum/lab-references.md).
+  Learner validation and manual accessibility review remain open.
+
 For every implementation PR, run the relevant focused tests, then the full
 offline suite and content checks from the repository root in a test environment.
 

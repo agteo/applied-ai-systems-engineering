@@ -58,8 +58,9 @@ function terrain(){
   return `<svg class="art" aria-hidden="true" viewBox="0 0 550 300" preserveAspectRatio="none"><defs><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".3" stop-color="white"/></linearGradient><mask id="mask"><rect width="550" height="300" fill="url(#fade)"/></mask></defs><g mask="url(#mask)">${drawing}</g></svg>`;
 }
 function home(){
-  const next=labs.find(l=>!state.done.includes(l.path));
+
   const role=data.paths.find(p=>p.id===state.role);
+  const next=(role?practice(role):labs).find(l=>!state.done.includes(l.path));
   const rows = group => group.map(l=>{
     const items=data.items.filter(i=>i.level===l.n);
     const n=items.filter(i=>i.kind==="Lab").length;
@@ -69,7 +70,7 @@ function home(){
   }).join("");
   main.innerHTML=`<section class="hero">${terrain()}${eyebrow("Applied agent engineering")}
   <h1>Curriculum map</h1><p>Follow one expense agent from its first tool call to a tested release. Build the foundation, then choose a specialty.</p>
-  <a class="btn" href="${!next?"#portfolio":state.done.length?docLink(next.path):"#level/1"}">${!next?"Build your portfolio":state.done.length?"Continue practice":"Start Level 1"} ${arrow}</a></section>
+  <a class="btn" href="${!next?(role?"#portfolio/"+encodeURIComponent(role.practice.at(-1)):"#portfolio"):role||state.done.length?docLink(next.path):"#level/1"}">${!next?"Build your portfolio":role?"Next · "+esc(next.title):state.done.length?"Continue practice":"Start Level 1"} ${arrow}</a></section>
   ${role?line("#paths/"+role.id,role.title,"Your selected path · "+role.levels.map(n=>"L"+n).join(" → ")):""}
   <div class="bar"><h2>Common foundation</h2><small>Levels 1–4</small></div>
   <div class="list">${rows(data.levels.slice(0,4))}</div>
@@ -182,6 +183,9 @@ function resources(n){
     n?"Level "+n:"",`<a href="${docLink("curriculum/references.md")}">Reading notes and verification dates</a>`);
 }
 
+function practice(role){
+  return role.practice.map(path=>labs.find(l=>l.path===path));
+}
 function paths(id) {
   const p=data.paths.find(r=>r.id===id);
   if(!p)return browse("Career paths","Pick a role to see its focus levels, portfolio work and remaining gaps. Filter by your current background.",data.paths,
@@ -192,9 +196,14 @@ function paths(id) {
     `<div class="actions"><button class="primary" id="choose">${state.role===id?"Remove selected path":"Choose this path"}</button><a href="#paths">All paths</a></div>
     <div class="cards"><section class="card"><h3>Where to start</h3><p>${esc(p.entry)}</p>${levels(p.levels)}<p>Electives ${levels(p.optional)||"· Open project"}</p></section>
     <section class="card"><h3>Skills to show</h3>${p.skills.map(tag).join("")}<p>Related roles · ${esc(p.roles.join(", "))}</p></section></div>
+    <h2>Practice sequence</h2>
+    <p>Start here if you meet the prerequisites. Open each level overview to review earlier material.</p>
+    <div class="list" id="sequence">${practice(p).map(itemRow).join("")}</div>
+    <div class="actions"><a href="${docLink("curriculum/lab-references.md")}">Compare your work</a>
+    <a href="${docLink("capstones/core-practical/pathways.md")}">Assessment briefs</a></div>
     <h2>Portfolio assignments</h2>${list(p.projects)}<p>${esc(p.assessment)}</p><div class="note">${esc(p.gaps)}</div>
     ${line("#matrix","Competency matrix","See evidence criteria and practical assignments.")}${line("#portfolio","Draft a portfolio entry")}`;
-  $("choose").onclick=()=>{state.role=state.role===id?"":id;save();paths(id);};
+  $("choose").onclick=()=>{state.role=state.role===id?"":id;save();paths(id);$("choose").focus();notice(state.role?"Practice sequence selected.":"Selection removed.");};
 }
 function industry(mode){
   const courses=mode==="courses";
@@ -217,7 +226,8 @@ function industry(mode){
 const labels=["Title","One-sentence claim","Problem","Measurement","Diagnosis","Intervention or decision","Evidence","Differentiating choice","What I would do next","Links"];
 function portfolio(key){
   const options=[...labs,...data.items.filter(i=>i.kind==="Project")];
-  const item=options.find(i=>i.path===key)||options.find(i=>state.drafts[i.path])||options.find(i=>state.done.includes(i.path))||options[0];
+  const selected=data.paths.find(r=>r.id===state.role);
+  const item=options.find(i=>i.path===key)||(selected&&practice(selected).reverse().find(i=>state.done.includes(i.path)))||options.find(i=>state.drafts[i.path])||options.find(i=>state.done.includes(i.path))||options[0];
   const current=state.drafts[item.path]||[item.title];
   const role=data.paths.find(r=>r.id===state.role);
   main.innerHTML=intro("My portfolio","Draft a reproducible account of your work. Progress and drafts stay in this browser. Exclude private cases, credentials and personal data.")+
@@ -251,7 +261,10 @@ function inline(text,path){
     if(url.startsWith("#/"))return esc(title)+" (separate viewer)";
     const u=new URL(url,"https://local/"+path);
     let key=decodeURIComponent(u.pathname.slice(1));
-    if(key.endsWith("/"))key+="README.md";
+    if(key.endsWith("/")){
+      if(!Object.hasOwn(data.docs,key+"README.md"))return external("https://github.com/agteo/applied-ai-systems-engineering/tree/main/"+key,title);
+      key+="README.md";
+    }
     if(Object.hasOwn(data.docs,key))return `<a href="${docLink(key)}${u.hash?"/"+encodeURIComponent(u.hash.slice(1)):""}">${esc(title)}</a>`;
     return external("https://github.com/agteo/applied-ai-systems-engineering/blob/main/"+key+u.hash,title);
   }).join("");
@@ -309,7 +322,7 @@ function reader(path,anchor){
       const td=table?"td":"th";
       if(!table)html+='<div class="scroll"><table>';
       table=true;
-      html+="<tr>"+s.slice(1,-1).split("|").map(cell=>`<${td}>${inline(cell.trim(),path)}</${td}>`).join("")+"</tr>";
+      html+="<tr>"+s.slice(1,-1).split("|").map(cell=>`<${td}${td==="th"?' scope="col"':""}>${inline(cell.trim(),path)}</${td}>`).join("")+"</tr>";
     }else if(heading){
       flush();
       const h=heading[1].length,slug=heading[2].toLowerCase().replace(/[^\w -]/g,"").replaceAll(" ","-");
@@ -325,12 +338,31 @@ function reader(path,anchor){
   const done=state.done.includes(path);
   main.innerHTML=`<article>${item?`<div class="actions"><a href="#level/${item.level}">← Level ${item.level}</a> ${tag(item.kind)} ${lab?tag(item.minutes+" min"):""}</div>`:""}
   ${lab?`<div class="actions"><button class="primary" id="complete">${done?"Completed · Undo":"Mark complete"}</button><a href="#portfolio/${encodeURIComponent(path)}">Write up evidence</a></div>`:""}${html}</article>`;
+  if(lab){
+    const selected=data.paths.find(r=>r.id===state.role&&r.practice.includes(path));
+    const next=selected&&practice(selected).find(l=>l.path!==path&&!state.done.includes(l.path));
+    main.querySelector("article").insertAdjacentHTML("beforeend",`<div class="actions">
+      <a href="${docLink("curriculum/lab-references.md")}/level-${item.level}">Level ${item.level} references</a>
+      ${selected?`<a href="#paths/${selected.id}">My sequence</a>`:""}
+      ${next?`<a href="${docLink(next.path)}">Continue · ${esc(next.title)}</a>`:""}
+    </div>`);
+  }
   if(lab)$("complete").onclick=()=>{
     state.done=done?state.done.filter(x=>x!==path):[...state.done,path];save();reader(path);$("complete").focus();
   };
-  if(anchor)$("section-"+anchor)?.scrollIntoView();
+  const section=anchor&&$("section-"+anchor);
+  if(section){
+    section.tabIndex=-1;
+    section.focus({preventScroll:true});
+    section.scrollIntoView();
+  }
 }
 
+document.querySelector(".skip").onclick=e=>{
+  e.preventDefault();
+  main.focus();
+  main.scrollIntoView();
+};
 function route(){
   let [key,arg,anchor]=(location.hash.slice(1)||"map").split("/");
   try{arg=decodeURIComponent(arg||"");anchor=decodeURIComponent(anchor||"");}catch{key="map";}
@@ -346,6 +378,7 @@ function route(){
   const pages={map:home,level:level,labs:labPage,resources,paths,industry,portfolio,read:reader,
     matrix:()=>reader("tracks/competency-matrix.md"),practice:assessment};
   (Object.hasOwn(pages,key)?pages[key]:home)(arg,anchor);
+  document.title=(main.querySelector("h1")?.textContent||menu[current][0])+" · StrongBench";
 }
 function matches(){
   const q=$("query").value.toLowerCase().trim();

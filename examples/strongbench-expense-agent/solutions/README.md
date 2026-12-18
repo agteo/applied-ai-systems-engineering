@@ -1,6 +1,6 @@
 # Level 1 Reference Solutions
 
-Five runnable solutions, one per Level 1 lab. Each is self-contained and prints what it did, so you can diff behaviour, not just code.
+Six runnable solutions, one per Level 1 lab. Each is self-contained and prints what it did, so you can diff behaviour, not just code.
 
 Level 2 reference artifacts are indexed in
 [`level-2/README.md`](level-2/README.md). They live mostly under `evals/`
@@ -14,6 +14,7 @@ not one-off lab files.
 | [Lab 3: Policy Search](../../../levels/01-build/labs/lab-03-policy-search.md) | [`lab_03_policy_search.py`](lab_03_policy_search.py) | `python solutions/lab_03_policy_search.py` |
 | [Lab 4: Trace Capture](../../../levels/01-build/labs/lab-04-trace-capture.md) | [`lab_04_trace_capture.py`](lab_04_trace_capture.py) | `python solutions/lab_04_trace_capture.py` |
 | [Lab 5: Intelligence Primitive Benchmark](../../../levels/01-build/labs/lab-05-intelligence-primitive-benchmark.md) | [`lab_05_intelligence_primitive_benchmark.py`](lab_05_intelligence_primitive_benchmark.py) | `python solutions/lab_05_intelligence_primitive_benchmark.py` |
+| [Lab 6: Harness Portability](../../../levels/01-build/labs/lab-06-harness-portability.md) | [Adapter comparison](lab_06_harness_portability.py) | `python solutions/lab_06_harness_portability.py` |
 
 ## How to use these
 
@@ -28,6 +29,8 @@ Write your own version first. Then read the solution and compare on these questi
 **Lab 4.** Can a second script load all of your traces with plain `json.loads`, with no special cases? Run `python -m strongbench_agent.check_traces traces/level-1.jsonl` against your own bundle. It fails with the trace id and the field name, not just "invalid".
 
 **Lab 5.** Did you label the data with something no candidate produced? The solution labels from the committed `required_tools` field for exactly this reason — scoring the scripted planner against its own behaviour gives it a perfect score and teaches nothing. Then read the safety column before the accuracy column: the most accurate candidate in that table is also the one that misses the most approval-required tasks.
+
+**Lab 6.** Compare the rejected call with the valid call that the simulated approval tool denies. Which one reached the tool? Show where each adapter records the denial and which evidence would change your decision.
 
 ## What "reference" does not mean
 

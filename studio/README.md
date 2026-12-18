@@ -8,7 +8,10 @@ Stop with Ctrl+C. Restart after editing the source materials.
 - Filter labs by topic, effort, compute and progress. Estimated times reflect
   the exercise, excluding optional training. The reader supports common
   Markdown blocks. Open source and artifact links on GitHub for full files.
-- Select a pathway, use the matrix to choose evidence and mark labs complete
+- Select a pathway to follow a suggested practice sequence. The map resumes
+  the first unfinished lab in that sequence. Shared labs count across paths.
+  Use the [reference index](../curriculum/lab-references.md) to open each self-check.
+- Use the matrix to choose evidence and mark labs complete
   as a personal record. Draft a writeup for each lab or project. Preview and
   download the Markdown before clearing browser storage.
 - Compare sampled postings and courses by region or provider. Read the
@@ -26,5 +29,5 @@ shared profiles. Links to providers and GitHub require internet access.
 For contributors, maintain level metadata in [the catalog](__init__.py),
 lab objectives in level indexes, [readings](../curriculum/references.md)
 and [paths](../tracks/pathways.json) at their sources. Test with
-`python3 -m pytest studio` and `node --check studio/app.js`. Node is only
-used for the development syntax check.
+`python3 -m pytest studio` and `node --check studio/app.js`. See the [release guide](../docs/launch-readiness.md)
+for the browser rehearsal and its optional Node dependencies.

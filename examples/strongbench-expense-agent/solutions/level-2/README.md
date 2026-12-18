@@ -8,6 +8,8 @@ These are the reference artifacts for the Level 2 evaluation labs.
 | Lab 2: Deterministic Graders | [`evals/strongbench_benchmark/graders/deterministic.py`](../../../../evals/strongbench_benchmark/graders/deterministic.py) and [`evals/strongbench_benchmark/graders/contract.py`](../../../../evals/strongbench_benchmark/graders/contract.py) |
 | Lab 3: Rubric Judge | [`evals/strongbench_benchmark/graders/rubric.md`](../../../../evals/strongbench_benchmark/graders/rubric.md), [`evals/strongbench_benchmark/graders/rubric.py`](../../../../evals/strongbench_benchmark/graders/rubric.py), and [`evals/strongbench_benchmark/judge_agreement/human_reviewed.jsonl`](../../../../evals/strongbench_benchmark/judge_agreement/human_reviewed.jsonl) |
 | Lab 4: Eval Report | [`evals/report.py`](../../../../evals/report.py) and [`evals/reports/sample-report.md`](../../../../evals/reports/sample-report.md) |
+| Lab 5: Calibrated Verifier | [Calibration report](../../../../evals/verifier_calibration/strongbench/calibration-report.md) |
+| Lab 6: Paired Process Evaluation | [Worked review](paired-review.md), [replay runner](../../../../evals/replay.py) and [integrity tests](../../../../evals/tests/test_replay.py) |
 
 The reference solution deliberately leaves visible failures in the scripted
 baseline. A benchmark that only celebrates passing cases is not useful for

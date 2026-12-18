@@ -40,7 +40,7 @@ discovery.
 
 **Decision rule.** Below.
 
-**Current offline result.** 360 accepted rollouts, no trained-policy result,
+**StrongBench rollout analysis.** 360 accepted rollouts, no trained-policy result,
 "ready for experiment design, not adoption." A plan that states its own status
 cannot be mistaken for a report.
 

@@ -1,12 +1,9 @@
 # RL Literacy for Agent Engineers
 
-**What this track does not do:** it does not prepare you for an RL engineering
-role. No training run happens here. If you need learning curves on your CV, this
-track is the literacy prerequisite, not the qualification.
-
-Renamed from "RL for Agent Reliability" because that title promised reliability
-engineering while the track delivered analysis. The completion bar below is one
-the analysis path can actually meet.
+Study rollout quality first. Then use the optional [invoice policy lab](../levels/07-reinforcement-learning/labs/lab-07-invoice-policy.md)
+to train two tabular policies on a CPU and inspect their learning curves.
+The task tests a small action space. It cannot establish readiness for
+an RL engineering role.
 
 The executable path is [`rl_reliability/strongbench/`](../rl_reliability/strongbench/) and the
 hosted adapter is

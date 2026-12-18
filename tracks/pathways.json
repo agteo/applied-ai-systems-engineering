@@ -1,6 +1,7 @@
 [
   {
     "id": "applied",
+    "practice": ["1.1", "1.2", "2.6", "3.3", "4.5"],
     "title": "Applied Agent Engineer",
     "summary": "Build a tool-using workflow, trace its decisions and prove a change is safe to release.",
     "entry": "Read Python and JSON, call an API and write a failing test. Start with the L1 expense agent if tool schemas are new.",
@@ -18,6 +19,7 @@
   },
   {
     "id": "quality",
+    "practice": ["2.2", "2.5", "3.5", "4.2"],
     "title": "Agent Quality Engineer",
     "summary": "Own the test suite and release checks that catch regressions as an agent evolves.",
     "entry": "Write regression tests, read a trace and explain a false positive. Review the L1 tool contract before grading calls.",
@@ -35,6 +37,7 @@
   },
   {
     "id": "assurance",
+    "practice": ["2.6", "3.1", "3.5", "4.4"],
     "title": "Independent Agent Assurance Engineer",
     "summary": "Examine another team's claims and decide whether the evidence supports the proposed use.",
     "entry": "Read process rules, identify control owners and explain what an audit record can establish. Learn trace review before assessing a release.",
@@ -52,6 +55,7 @@
   },
   {
     "id": "forward-deployed",
+    "practice": ["1.6", "2.4", "3.4", "4.5"],
     "title": "Forward-Deployed Agent Engineer",
     "summary": "Turn a customer's operating procedure into an integration with measurable acceptance criteria.",
     "entry": "Map a business process, interview a workflow owner and debug an API request. Pair with a backend engineer while learning Python.",
@@ -69,6 +73,7 @@
   },
   {
     "id": "model-improvement",
+    "practice": ["2.4", "4.2", "5.1", "5.7"],
     "title": "Model Improvement Engineer",
     "summary": "Decide whether to train, construct traceable datasets and evaluate model adaptations against simpler fixes.",
     "entry": "Understand Python data pipelines and evaluation splits. Add PyTorch, tokenization and memory planning before an actual training run.",
@@ -86,6 +91,7 @@
   },
   {
     "id": "environment",
+    "practice": ["2.6", "3.3", "6.5", "6.6", "6.7"],
     "title": "Environment and Verifier Engineer",
     "summary": "Build resettable simulations and check whether reward signals distinguish legitimate success from shortcuts.",
     "entry": "Model API state transitions, write fixtures and reason about concurrent workers. Use L2 and L3 to diagnose verifier errors.",
@@ -103,6 +109,7 @@
   },
   {
     "id": "rl",
+    "practice": ["5.7", "6.7", "7.5", "7.7"],
     "title": "Agent Learning / RL Engineer",
     "summary": "Connect model training, environment quality and reward validity to independently measured learning.",
     "entry": "Complete the common foundation. Bring probability, optimization and PyTorch experience before L5 training and L6 environment work.",
@@ -112,7 +119,7 @@
       "Rescore the same rollouts with outcome-only and process-aware rewards. Identify a shortcut and report independent task success.",
       "Design a capped training experiment with matched seeds, checkpoint evaluation and instability stops. Separate planned measurements from recorded runs."
     ],
-    "assessment": "RL Engineer · proposed extended project. Current L7 work assesses rollout analysis only.",
+    "assessment": "RL Engineer · proposed extended project. Practise with the CPU invoice policy and compare unseen cases.",
     "roles": ["Reinforcement Learning Engineer", "Post-Training Research Engineer"],
     "skills": ["Credit assignment", "Reward validation", "Rollout analysis", "Experiment design"],
     "gaps": "Run and debug actual optimization, reproduce gains across seeds and demonstrate GPU utilization and distributed training skills.",
@@ -120,6 +127,7 @@
   },
   {
     "id": "domain",
+    "practice": ["2.1", "2.3", "2.4"],
     "title": "Domain Expert to Evaluator",
     "summary": "Turn professional judgment into realistic tasks, explicit scoring rules and examples that resolve disagreement.",
     "entry": "Bring a workflow you know well and explain one exception. Start in a document or spreadsheet. No coding, model training or GPU is required.",

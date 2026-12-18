@@ -118,6 +118,9 @@ def catalog():
         "capstones",
         "resources",
         "examples/portfolio",
+        "examples/reference-artifacts",
+        "examples/strongbench-expense-agent/solutions",
+        "rl_reliability",
         "model_improvement/invoice",
         "model_improvement/gateway",
     ):
@@ -184,12 +187,17 @@ def catalog():
     def data(path):
         return json.loads((ROOT / path).read_text(encoding="utf-8"))
 
+    paths = data("tracks/pathways.json")
+    labs = {f"{i['level']}.{i['number']}": i["path"] for i in items if i["kind"] == "Lab"}
+    for role in paths:
+        role["practice"] = [labs[key] for key in role["practice"]]
+
     return {
         "levels": levels,
         "items": items,
         "docs": docs,
         "resources": list(readings()),
-        "paths": data("tracks/pathways.json"),
+        "paths": paths,
         "assessment": data("capstones/core-practical/examples.json"),
         "gateway": data("model_improvement/gateway/reference.json"),
         "invoice": data("rl_reliability/invoice-results.json"),

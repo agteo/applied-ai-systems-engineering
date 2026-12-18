@@ -15,6 +15,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check curriculum links, career paths and offline solutions
+        run: python3 -m scripts.check_launch --solutions
+
       - name: Check portfolio artifacts
         run: python3 scripts/check_portfolio_surface.py
 
@@ -23,3 +26,12 @@ jobs:
           python -m pip install 'pytest>=8,<10'
           python -m pytest -q studio industry
           node --check studio/app.js
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Exercise learner journeys and lab navigation in Chrome
+        run: |
+          npm install --prefix "$RUNNER_TEMP/studio" --ignore-scripts --no-save playwright@1.62.1
+          NODE_PATH="$RUNNER_TEMP/studio/node_modules" node scripts/check_studio.cjs

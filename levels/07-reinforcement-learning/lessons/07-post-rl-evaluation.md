@@ -119,7 +119,9 @@ you your instruments still work.
 ## The Honest Report
 
 [`experiment-report.md`](../../../rl_reliability/strongbench/experiment-report.md)
-is what this looks like when there is nothing to report:
+covers the untrained StrongBench rollout baseline. Compare it with the
+[completed invoice policy experiment](../../../rl_reliability/README.md).
+The baseline report states the following limit.
 
 ```text
 Do not claim RL improvement yet. The local simulator, the adapter, and the

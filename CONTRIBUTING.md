@@ -56,6 +56,7 @@ python3 -m strongbench_agent.check_traces traces/level-1.jsonl
 cd ../..
 
 # content gates
+python3 -m scripts.check_launch --solutions
 python3 scripts/check_lesson_depth.py
 python3 scripts/check_portfolio_surface.py
 ```

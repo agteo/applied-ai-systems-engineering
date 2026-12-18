@@ -434,8 +434,8 @@ The learner can create a reproducible environment with tasks, state transitions,
 
 ## Level 7: RL Literacy for Agent Engineers
 
-**Entry** — 5A model comparison and L6 verifier QA. Actual training also
-requires 5B. Map one trajectory to states, actions and rewards. Explain credit
+**Entry** — 5A model comparison and L6 verifier QA. The optional tabular experiment uses the Python standard library.
+For language model training, complete 5B first. Map one trajectory to states, actions and rewards. Explain credit
 assignment when a correct total follows a forbidden call. Compare outcome-only
 and process-aware rewards on matched rollouts using an independent success
 oracle. Report unseen-task success and exploit rate. For a proposed training
@@ -473,7 +473,7 @@ Teach learners how agents can improve through experience, how verifier-derived r
 
 ### Project
 
-Analyze rollouts, rewards, and a proposed training setup for the StrongBench Finance Operations Simulator. Running RL training is optional. The local simulator and verifier contracts exist; a validated end-to-end RL training environment and reference run are pending.
+Analyze rollouts, rewards, and a proposed training setup for the StrongBench Finance Operations Simulator. The optional [invoice lab](../levels/07-reinforcement-learning/labs/lab-07-invoice-policy.md) trains and evaluates a tabular policy locally. Hosted RL still requires an independent run.
 
 ### Exit Criteria
 
